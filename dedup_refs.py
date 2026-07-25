@@ -2,10 +2,10 @@
 """
 Deduplicação multi-fonte do corpus da revisão de escopo (v2 — corpus reconciliado).
 
-Fontes escaneadas:
+Fontes escaneadas (todas em contexto/bases/):
   - RIS:    cochranelibrary/, Google Scholar/, Web Of Science/, Scopus/,
             01_exportacoes_brutas/, 03_incluidos_revisao_anterior/
-  - NBIB:   02_pubmed_nbib/, 04_pubmed_string_nbib/
+  - NBIB:   02_pubmed_nbib/, Pubmed/
   - BibTeX: CINAHL-EBSCO/
 
 Chave de deduplicação (em ordem de prioridade):
@@ -13,9 +13,9 @@ Chave de deduplicação (em ordem de prioridade):
   2. PubMed ID (apenas valores puramente numéricos)
   3. Similaridade de título normalizado >= 0.88 (difflib.SequenceMatcher)
 
-Nota: wos_string 1.ris (versão original, 365 registros) é IGNORADO propositalmente —
-substituído por "wos_string 1 arrumada.ris" (741 registros, versão corrigida
-fornecida pela equipe em 2026-07-24, PR #4).
+Nota: Web Of Science/wos_string 1.ris (versão original, 365 registros) foi
+removido do corpus — substituído por "wos_string 1 arrumada.ris" (741
+registros, versão corrigida fornecida pela equipe em 2026-07-24, PR #4).
 """
 
 import os
@@ -30,9 +30,6 @@ BASE_DIR = (
 OUTPUT_RIS = os.path.join(BASE_DIR, "00_IMPORTAR_RAYYAN", "merged_dedup_Jul11-2026.ris")
 
 SKIP_NAMES = {"merged_dedup_Jul6-2026.ris", "merged_dedup_Jul11-2026.ris", "pubmed-tmp.txt"}
-SKIP_PATHS = {
-    os.path.join(BASE_DIR, "Web Of Science", "wos_string 1.ris"),  # substituído por "arrumada"
-}
 
 RIS_DIRS = [
     "cochranelibrary",
@@ -44,7 +41,7 @@ RIS_DIRS = [
 ]
 NBIB_DIRS = [
     "02_pubmed_nbib",
-    "04_pubmed_string_nbib",
+    "Pubmed",
 ]
 BIBTEX_DIRS = [
     "CINAHL-EBSCO",
@@ -185,7 +182,7 @@ def load_all():
             return
         for ext in exts:
             for path in sorted(glob.glob(os.path.join(d, f"*{ext}"))):
-                if os.path.basename(path) in SKIP_NAMES or path in SKIP_PATHS:
+                if os.path.basename(path) in SKIP_NAMES:
                     continue
                 yield path
 

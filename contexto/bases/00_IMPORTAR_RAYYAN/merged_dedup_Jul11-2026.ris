@@ -41294,73 +41294,48 @@ ER  -
 
 TY  - JOUR
 TI  - Generating SOAP Notes from Doctor-Patient Conversations Using Modular Summarization Techniques
-AU  - Krishna, Kundan
 PY  - 2021
-T2  - arXiv preprint
 DO  - 10.48550/arxiv.2005.01795
-KW  - SOAP notes; clinical documentation; summarization; NLP
 ER  - 
 
 TY  - JOUR
 TI  - Toward Automated Clinical Transcriptions
-AU  - Klusty, Mitchell A.
 PY  - 2025
-T2  - PMC / University of Kentucky
-KW  - ASR; Whisper; PyAnnote; clinical transcription; on-premise; privacy
 ER  - 
 
 TY  - JOUR
 TI  - Data summarization method for chronic disease tracking
-AU  - Aleksić, Dejan
 PY  - 2017
-T2  - Journal of Biomedical Informatics
 DO  - 10.1016/j.jbi.2017.04.012
-KW  - EHR summarization; chronic disease; dashboard; clinical informatics
 ER  - 
 
 TY  - JOUR
 TI  - Automatic speech recognition performance for digital scribes: a performance comparison between general-purpose and specialized models
-AU  - Tran, Brian D.
 PY  - 2023
-T2  - AMIA / University of California
-KW  - ASR; digital scribe; WER; clinical transcription
 ER  - 
 
 TY  - JOUR
 TI  - Towards an Automated SOAP Note: Classifying Utterances from Medical Conversations
-AU  - Schloss, Benjamin
-AU  - Konam, Sandeep
 PY  - 2020
-T2  - Proceedings of Machine Learning Research
 DO  - 10.48550/arxiv.2007.08749
-KW  - SOAP notes; Bi-LSTM; utterance classification; clinical NLP
 ER  - 
 
 TY  - JOUR
 TI  - Health Literacy and Shared Decision-making
-AU  - Muscat, Danielle M.
 PY  - 2020
-T2  - Journal of General Internal Medicine
 DO  - 10.1007/s11606-020-05912-0
-KW  - health literacy; shared decision-making; patient communication
 ER  - 
 
 TY  - JOUR
 TI  - Patient and Healthcare Team Adherence in Orthopaedics: A Systematic Review
-AU  - Rucinski, Kylee
 PY  - 2022
-T2  - Journal of Patient Care
 DO  - 10.35248/2573-4598.22.8.203
-KW  - adherence; orthopaedics; rehabilitation; systematic review
 ER  - 
 
 TY  - JOUR
 TI  - A scoping review of AI, speech and natural language processing methods for assessment of clinician-patient communication
-AU  - Albert, Pierre
 PY  - 2024
-T2  - medRxiv
 DO  - 10.1101/2024.12.13.24318778
-KW  - speech analytics; NLP; clinician-patient communication; scoping review
 ER  - 
 
 TY  - JOUR
