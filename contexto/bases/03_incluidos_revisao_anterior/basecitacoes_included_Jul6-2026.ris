@@ -1,0 +1,203 @@
+TY  - JOUR
+AU  - Bazoge, Adrien
+AU  - Morin, Emmanuel
+AU  - Daille, Béatrice
+AU  - Gourraud, Pierre-Antoine
+TI  - Applying Natural Language Processing to Textual Data From Clinical Data Warehouses: Systematic Review
+T2  - JMIR Medical Informatics
+PY  - 2023
+DO  - 10.2196/42477
+KW  - NLP; clinical data warehouses; transformers; systematic review
+ER  -
+
+TY  - JOUR
+AU  - Navarro, David Fraile
+TI  - Clinical named entity recognition and relation extraction using natural language processing of medical free text: A systematic review
+T2  - International Journal of Medical Informatics
+PY  - 2023
+DO  - 10.1016/j.ijmedinf.2023.105122
+KW  - NER; BERT; clinical NLP; systematic review
+ER  -
+
+TY  - JOUR
+AU  - Watabe, Satoshi
+TI  - A patient-centered approach to developing and validating a natural language processing model for extracting patient-reported symptoms
+T2  - Scientific Reports
+PY  - 2025
+DO  - 10.1038/s41598-025-12845-3
+KW  - BERT-CRF; patient-reported symptoms; NLP; symptom extraction
+ER  -
+
+TY  - JOUR
+AU  - Sezgin, Emre
+TI  - Extracting Medical Information From Free-Text and Unstructured Patient-Generated Health Data Using Natural Language Processing Methods: Feasibility Study With Real-world Data
+T2  - JMIR Formative Research
+PY  - 2023
+DO  - 10.2196/43014
+KW  - NER; SNOMED CT; zero-shot; patient-generated health data
+ER  -
+
+TY  - JOUR
+AU  - Koleck, Theresa A.
+TI  - Natural language processing of symptoms documented in free-text narratives of electronic health records: a systematic review
+T2  - Journal of the American Medical Informatics Association (JAMIA)
+PY  - 2019
+DO  - 10.1093/jamia/ocy173
+KW  - NLP; symptom extraction; EHR; systematic review
+ER  -
+
+TY  - JOUR
+AU  - Wang, Yanshan
+TI  - Clinical Information Extraction Applications: A Literature Review
+T2  - Journal of Biomedical Informatics
+PY  - 2018
+DO  - 10.1016/j.jbi.2017.11.011
+KW  - clinical NLP; information extraction; cTAKES; MedLEE; literature review
+ER  -
+
+TY  - JOUR
+AU  - Krishna, Kundan
+TI  - Generating SOAP Notes from Doctor-Patient Conversations Using Modular Summarization Techniques
+T2  - arXiv preprint
+PY  - 2021
+DO  - 10.48550/arXiv.2005.01795
+KW  - SOAP notes; clinical documentation; summarization; NLP
+ER  -
+
+TY  - JOUR
+AU  - Klusty, Mitchell A.
+TI  - Toward Automated Clinical Transcriptions
+T2  - PMC / University of Kentucky
+PY  - 2025
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC12150720/
+KW  - ASR; Whisper; PyAnnote; clinical transcription; on-premise; privacy
+ER  -
+
+TY  - JOUR
+AU  - Abbasian, Mahyar
+TI  - Foundation metrics for evaluating effectiveness of healthcare conversations powered by generative AI
+T2  - npj Digital Medicine
+PY  - 2024
+DO  - 10.1038/s41746-024-01074-z
+KW  - generative AI; RAG; groundedness; safety; empathy; healthcare conversations
+ER  -
+
+TY  - JOUR
+AU  - Aleksić, Dejan
+TI  - Data summarization method for chronic disease tracking
+T2  - Journal of Biomedical Informatics
+PY  - 2017
+DO  - 10.1016/j.jbi.2017.04.012
+KW  - EHR summarization; chronic disease; dashboard; clinical informatics
+ER  -
+
+TY  - JOUR
+AU  - Tran, Brian D.
+TI  - Automatic speech recognition performance for digital scribes: a performance comparison between general-purpose and specialized models
+T2  - AMIA / University of California
+PY  - 2023
+UR  - https://pmc.ncbi.nlm.nih.gov/articles/PMC10148344/
+KW  - ASR; digital scribe; WER; clinical transcription
+ER  -
+
+TY  - JOUR
+AU  - Schloss, Benjamin
+AU  - Konam, Sandeep
+TI  - Towards an Automated SOAP Note: Classifying Utterances from Medical Conversations
+T2  - Proceedings of Machine Learning Research
+PY  - 2020
+DO  - 10.48550/arXiv.2007.08749
+KW  - SOAP notes; Bi-LSTM; utterance classification; clinical NLP
+ER  -
+
+TY  - JOUR
+AU  - van Buchem, Marieke M.
+TI  - The digital scribe in clinical practice: a scoping review and research agenda
+T2  - npj Digital Medicine
+PY  - 2021
+DO  - 10.1038/s41746-021-00432-5
+KW  - digital scribe; ASR; clinical documentation; scoping review
+ER  -
+
+TY  - JOUR
+AU  - Shao, Jiayi
+TI  - Development of a measurement of doctor-patient communication quality scale
+T2  - Frontiers in Public Health
+PY  - 2025
+DO  - 10.3389/fpubh.2025.1606403
+KW  - doctor-patient communication; DPCQ scale; communication quality; health education
+ER  -
+
+TY  - JOUR
+AU  - Muscat, Danielle M.
+TI  - Health Literacy and Shared Decision-making
+T2  - Journal of General Internal Medicine
+PY  - 2020
+DO  - 10.1007/s11606-020-05912-0
+KW  - health literacy; shared decision-making; patient communication
+ER  -
+
+TY  - JOUR
+AU  - Kelley, John M.
+TI  - The Influence of the Patient-Clinician Relationship on Healthcare Outcomes: A Systematic Review and Meta-Analysis
+T2  - PLoS ONE
+PY  - 2014
+DO  - 10.1371/journal.pone.0094207
+KW  - patient-clinician relationship; healthcare outcomes; meta-analysis; communication
+ER  -
+
+TY  - JOUR
+AU  - Rucinski, Kylee
+TI  - Patient and Healthcare Team Adherence in Orthopaedics: A Systematic Review
+T2  - Journal of Patient Care
+PY  - 2022
+DO  - 10.35248/2573-4598.22.8.203
+KW  - adherence; orthopaedics; rehabilitation; systematic review
+ER  -
+
+TY  - JOUR
+AU  - McCabe, Rose
+AU  - Healey, Patrick G.T.
+TI  - Miscommunication in Doctor-Patient Communication
+T2  - Topics in Cognitive Science
+PY  - 2018
+DO  - 10.1111/tops.12337
+KW  - doctor-patient communication; self-repair; adherence; conversation analysis
+ER  -
+
+TY  - JOUR
+AU  - Alkhamees, Mohammad
+AU  - Alasqah, Ibrahim
+TI  - Patient-physician communication in intercultural settings: An integrative review
+T2  - Heliyon
+PY  - 2023
+DO  - 10.1016/j.heliyon.2023.e22667
+KW  - intercultural communication; doctor-patient; barriers; health outcomes
+ER  -
+
+TY  - JOUR
+AU  - Fagherazzi, Guy
+TI  - Voice for Health: The Use of Vocal Biomarkers from Research to Clinical Practice
+T2  - Digital Biomarkers
+PY  - 2021
+DO  - 10.1159/000515346
+KW  - vocal biomarkers; speech analytics; acoustic features; digital health
+ER  -
+
+TY  - JOUR
+AU  - Albert, Pierre
+TI  - A scoping review of AI, speech and natural language processing methods for assessment of clinician-patient communication
+T2  - medRxiv
+PY  - 2024
+DO  - 10.1101/2024.12.13.24318778
+KW  - speech analytics; NLP; clinician-patient communication; scoping review
+ER  -
+
+TY  - RPRT
+AU  - Imel, Zac
+TI  - Identifying Topics in Patient and Doctor Conversations Using Natural Language Processing Methods
+T2  - PCORI Final Research Report
+PY  - 2022
+DO  - 10.25302/08.2021.me.160234167
+KW  - NLP; doctor-patient conversations; emotional valence; neural networks
+ER  -

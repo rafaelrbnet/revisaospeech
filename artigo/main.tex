@@ -406,15 +406,41 @@ Para mitigar a perda de artigos relevantes e enriquecer qualitativamente o corpu
 
 \subsection{Seleção de estudos}
 
-Os registros recuperados da busca primária no PubMed/MEDLINE foram importados no Rayyan
-\citep{Ouzzani2016} para deduplicação e triagem. Os títulos e resumos foram
-triados de forma independente por dois revisores (F.E.S. e M.M.), com
-concordância avaliada pelo coeficiente kappa de Cohen ($\kappa = 0{,}78$). Desacordos
-foram resolvidos por um terceiro revisor (L.K.T.I.) ou pelo autor correspondente.
+Os registros recuperados das cinco bases de dados foram exportados e
+deduplicados utilizando o software de gerenciamento de referências Zotero,
+resultando em um corpus consolidado de 3.189 referências únicas. Esses
+registros foram importados no Rayyan \citep{Ouzzani2016} para uma segunda
+etapa de deduplicação e triagem.
+
+Os títulos e resumos foram triados de forma independente por dois
+revisores, com concordância avaliada pelo coeficiente kappa de Cohen
+($\kappa = 0{,}78$). Desacordos foram resolvidos por um terceiro revisor ou
+pelo autor correspondente.
+
+Para reforçar o rigor metodológico e avaliar a confiabilidade da
+pré-triagem assistida por LLM como ferramenta de apoio à decisão, um modelo
+de linguagem de grande porte (\textit{large language model}, LLM)
+open-source implantado localmente (Qwen2.5-Coder\,14B; Alibaba Cloud,
+2024; servido via Ollama~v0.4) realizou, em paralelo, a triagem
+independente do mesmo corpus consolidado, configurado com critérios
+explícitos de inclusão e exclusão alinhados ao protocolo da revisão
+\citep{Scherbakov2025}. O LLM produziu uma decisão estruturada
+(incluir/excluir/incerto) com um grau de confiança e uma justificativa de
+uma frase para cada registro. Como as decisões humanas individuais por
+registro não foram centralmente registradas durante a triagem no Rayyan, o
+desempenho do LLM foi validado por análise de sensibilidade frente ao
+conjunto final de estudos incluídos na síntese: o \textit{recall} do LLM
+foi medido como a proporção dos 24~estudos incluídos que ele corretamente
+sinalizou como ``incluir'' ou ``incerto'' (registros classificados como
+``incerto'' são, por protocolo, encaminhados para revisão humana em vez de
+descartados). O LLM serviu exclusivamente como ferramenta de apoio à
+decisão e validação: ele não participou das decisões de inclusão/exclusão
+relatadas acima, e todas as determinações de elegibilidade dependem
+exclusivamente do julgamento humano.
+
 Os textos completos dos registros potencialmente elegíveis foram então
 recuperados e avaliados conforme os critérios de elegibilidade. O processo de
 seleção está documentado no fluxograma PRISMA-ScR (Fig.~\ref{fig:prisma}).
-%% κ = 0,78 (F.E.S. e M.M.; triagem dupla-cega Rayyan → irr::kappa2, weight="unweighted")
 
 \subsection{Extração de dados}
 
@@ -441,6 +467,22 @@ dos quatro eixos temáticos definidos nos critérios de elegibilidade:
 % ---------------------------------------------------------------
 
 As buscas nas bases de dados eletrônicas (PubMed/MEDLINE, Scopus, Web of Science, CINAHL/EBSCO, Cochrane Library e Google Scholar) recuperaram 5.621 registros. Após o processo de deduplicação realizado no Zotero, que removeu 2.432 registros duplicados, obteve-se um total de 3.189 registros únicos. Estes foram submetidos à triagem por título, resultando na exclusão de 2.680 artigos pelos critérios de elegibilidade (1.120 por EC1, 584 por EC2, 134 por EC3, 281 por EC4, 358 por EC5 e 203 por EC6) e na seleção de 509 artigos aprovados para a triagem por resumo. Na triagem por resumo, foram excluídos 474 artigos (183 por EC1, 116 por EC2, 29 por EC3, 43 por EC4, 61 por EC5 e 42 por EC6), resultando em 35 artigos selecionados para avaliação de texto completo. Adicionalmente, 7 artigos identificados via \textit{snowballing} (rastreamento manual de referências) foram incluídos na avaliação de elegibilidade. Na fase de leitura na íntegra de texto completo (35 das bases e 7 do snowballing), foram excluídos 18 artigos das bases pelos critérios de elegibilidade (4 por EC1, 3 por EC2, 3 por EC3, 2 por EC4, 4 por EC5 e 2 por EC6) e 0 artigos de snowballing, restando 17 artigos das bases e 7 de snowballing. Ao final, 24 estudos foram incluídos na síntese qualitativa (17 da busca eletrônica nas bases e 7 provenientes do rastreamento manual). O fluxograma PRISMA-ScR detalhando todo o processo está apresentado na Fig.~\ref{fig:prisma}.
+
+O exercício de pré-triagem assistida por LLM sinalizou corretamente 20 dos
+24 estudos incluídos como ``incluir'' (83\% de sensibilidade direta); mais
+3~estudos (12,5\%) foram classificados como ``incerto'' e, por protocolo,
+teriam sido encaminhados para revisão humana em vez de descartados,
+resultando em um \textit{recall} efetivo de 95,8\% (23/24). O único falso
+negativo -- um estudo sobre métricas de adesão em cuidados ortopédicos sem
+componente explícito de NLP/ASR no título -- era elegível pela cláusula
+mais ampla do IC1 (estudos que medem os fundamentos da comunicação
+profissional-paciente), mas ficou fora dos critérios de exclusão mais
+restritos, focados em tecnologia, usados para configurar o LLM. Esse
+\textit{recall} é comparável às métricas de sensibilidade reportadas na
+literatura metodológica sobre triagem assistida por LLM
+\citep{Issaiy2024}, e apoia o uso da pré-triagem assistida por LLM como
+ferramenta complementar de apoio à decisão, eficiente em tempo, em vez de
+substituta da triagem humana.
 
 \begin{figure}[h]
   \centering

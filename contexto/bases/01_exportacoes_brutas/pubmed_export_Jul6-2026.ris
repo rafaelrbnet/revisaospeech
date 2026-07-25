@@ -1,0 +1,1508 @@
+TY  - JOUR
+AU  - Leung, TI
+AU  - Coristine, AJ
+AU  - Benis, A
+TI  - AI Scribes in Health Care: Balancing Transformative Potential With Responsible Integration
+T2  - JMIR Medical Informatics
+PY  - 2025
+VL  - 13
+SP  - e80898
+DO  - 10.2196/80898
+AN  - 40749188
+ER  -
+
+TY  - JOUR
+AU  - Coiera, E
+AU  - Kocaballi, B
+AU  - Halamka, J
+AU  - Laranjo, L
+TI  - The digital scribe
+T2  - NPJ Digital Medicine
+PY  - 2018
+VL  - 1
+SP  - 58
+DO  - 10.1038/s41746-018-0066-9
+AN  - 31304337
+ER  -
+
+TY  - JOUR
+AU  - Ng, JJW
+AU  - Wang, E
+AU  - Zhou, X
+AU  - Zhou, KX
+AU  - Goh, CXL
+AU  - Sim, GZN
+AU  - Tan, HK
+AU  - Goh, SSN
+AU  - Ng, QX
+TI  - Evaluating the performance of artificial intelligence-based speech recognition for clinical documentation: a systematic review
+T2  - BMC Medical Informatics and Decision Making
+PY  - 2025
+VL  - 25
+IS  - 1
+SP  - 236
+DO  - 10.1186/s12911-025-03061-0
+AN  - 40598136
+ER  -
+
+TY  - JOUR
+AU  - van Buchem, MM
+AU  - Kant, IMJ
+AU  - King, L
+AU  - Kazmaier, J
+AU  - Steyerberg, EW
+AU  - Bauer, MP
+TI  - Impact of a Digital Scribe System on Clinical Documentation Time and Quality: Usability Study
+T2  - JMIR AI
+PY  - 2024
+VL  - 3
+SP  - e60020
+DO  - 10.2196/60020
+AN  - 39312397
+ER  -
+
+TY  - JOUR
+AU  - Corcoran, CM
+AU  - Cecchi, GA
+TI  - Using Language Processing and Speech Analysis for the Identification of Psychosis and Other Disorders
+T2  - Biological Psychiatry: Cognitive Neuroscience and Neuroimaging
+PY  - 2020
+VL  - 5
+IS  - 8
+SP  - 770
+EP  - 779
+DO  - 10.1016/j.bpsc.2020.06.004
+AN  - 32771179
+ER  -
+
+TY  - JOUR
+AU  - Olah, J
+AU  - Spencer, T
+AU  - Cummins, N
+AU  - Diederen, K
+TI  - Automated analysis of speech as a marker of sub-clinical psychotic experiences
+T2  - Frontiers in Psychiatry
+PY  - 2024
+VL  - 14
+SP  - 1265880
+DO  - 10.3389/fpsyt.2023.1265880
+AN  - 38361830
+ER  -
+
+TY  - JOUR
+AU  - van Buchem, MM
+AU  - Boosman, H
+AU  - Bauer, MP
+AU  - Kant, IMJ
+AU  - Cammel, SA
+AU  - Steyerberg, EW
+TI  - The digital scribe in clinical practice: a scoping review and research agenda
+T2  - NPJ Digital Medicine
+PY  - 2021
+VL  - 4
+IS  - 1
+SP  - 57
+DO  - 10.1038/s41746-021-00432-5
+AN  - 33772070
+ER  -
+
+TY  - JOUR
+AU  - Falcetta, FS
+AU  - de Almeida, FK
+AU  - Lemos, JCS
+AU  - Goldim, JR
+AU  - da Costa, CA
+TI  - Automatic documentation of professional health interactions: A systematic review
+T2  - Artificial Intelligence in Medicine
+PY  - 2023
+VL  - 137
+SP  - 102487
+DO  - 10.1016/j.artmed.2023.102487
+AN  - 36868684
+ER  -
+
+TY  - JOUR
+AU  - Voleti, R
+AU  - Woolridge, SM
+AU  - Liss, JM
+AU  - Milanovic, M
+AU  - Stegmann, G
+AU  - Hahn, S
+AU  - Harvey, PD
+AU  - Patterson, TL
+AU  - Bowie, CR
+AU  - Berisha, V
+TI  - Language Analytics for Assessment of Mental Health Status and Functional Competency
+T2  - Schizophrenia Bulletin
+PY  - 2023
+VL  - 49
+IS  - Suppl 2
+SP  - S183
+EP  - S195
+DO  - 10.1093/schbul/sbac176
+AN  - 36946533
+ER  -
+
+TY  - JOUR
+AU  - Renato, A
+AU  - Luna, D
+AU  - Benitez, S
+TI  - Development of an ASR System for Medical Conversations
+T2  - Studies in Health Technology and Informatics
+PY  - 2024
+VL  - 310
+SP  - 664
+EP  - 668
+DO  - 10.3233/SHTI231048
+AN  - 38269892
+ER  -
+
+TY  - JOUR
+AU  - Jobb, B
+AU  - Banfai-Csonka, H
+AU  - Grof, K
+AU  - Kondor, M
+AU  - Banfai, B
+TI  - Invisible support, life-saving cooperation
+T2  - Orvosi Hetilap
+PY  - 2025
+VL  - 166
+IS  - 28
+SP  - 1083
+EP  - 1090
+DO  - 10.1556/650.2025.33335
+AN  - 40652454
+ER  -
+
+TY  - JOUR
+AU  - Zolensky, A
+AU  - Jang, KJ
+AU  - Sabin, J
+AU  - Hartzler, A
+AU  - Alasaly, B
+AU  - Mopidevi, S
+AU  - Liberman, M
+AU  - Johnson, K
+TI  - Speaker Role Identification in Clinical Conversations
+T2  - medRxiv
+PY  - 2025
+SP  - 2025.08.14.25332837
+DO  - 10.1101/2025.08.14.25332837
+AN  - 41282782
+ER  -
+
+TY  - JOUR
+AU  - Trayvick, J
+AU  - Barkley, SB
+AU  - McGowan, A
+AU  - Srivastava, A
+AU  - Peters, AW
+AU  - Cecchi, GA
+AU  - Foss-Feig, JH
+AU  - Corcoran, CM
+TI  - Speech and language patterns in autism: Towards natural language processing as a research and clinical tool
+T2  - Psychiatry Research
+PY  - 2024
+VL  - 340
+SP  - 116109
+DO  - 10.1016/j.psychres.2024.116109
+AN  - 39106814
+ER  -
+
+TY  - JOUR
+AU  - Lopes da Cunha, P
+AU  - Ruiz, F
+AU  - Ferrante, F
+AU  - Sterpin, LF
+AU  - Ibanez, A
+AU  - Slachevsky, A
+AU  - Matallana, D
+AU  - Martinez, A
+AU  - Hesse, E
+AU  - Garcia, AM
+TI  - Automated free speech analysis reveals distinct markers of Alzheimer's and frontotemporal dementia
+T2  - PLoS ONE
+PY  - 2024
+VL  - 19
+IS  - 6
+SP  - e0304272
+DO  - 10.1371/journal.pone.0304272
+AN  - 38843210
+ER  -
+
+TY  - JOUR
+AU  - Rajher, R
+AU  - Marinkovic, M
+AU  - Prelog, PR
+AU  - Zabkar, J
+TI  - Automated speech-fluency explanations for schizophrenia diagnosis
+T2  - Scientific Reports
+PY  - 2025
+VL  - 16
+IS  - 1
+SP  - 3243
+DO  - 10.1038/s41598-025-33129-w
+AN  - 41429903
+ER  -
+
+TY  - JOUR
+AU  - Sezgin, E
+AU  - Sirrianni, J
+AU  - Kranz, K
+TI  - Development and Evaluation of a Digital Scribe: Conversation Summarization Pipeline for Emergency Department Counseling Sessions towards Reducing Documentation Burden
+T2  - medRxiv
+PY  - 2023
+SP  - 2023.12.06.23299573
+DO  - 10.1101/2023.12.06.23299573
+AN  - 38106162
+ER  -
+
+TY  - JOUR
+AU  - Anmella, G
+AU  - De Prisco, M
+AU  - Joyce, JB
+AU  - Valenzuela-Pascual, C
+AU  - Mas-Musons, A
+AU  - Oliva, V
+AU  - Fico, G
+AU  - Chatzisofroniou, G
+AU  - Mishra, S
+AU  - Al-Soleiti, M
+AU  - Corponi, F
+AU  - Gimenez-Palomo, A
+AU  - Montejo, L
+AU  - Gonzalez-Campos, M
+AU  - Popovic, D
+AU  - Pacchiarotti, I
+AU  - Valenti, M
+AU  - Cavero, M
+AU  - Colomer, L
+AU  - Grande, I
+AU  - Benabarre, A
+AU  - Llach, CD
+AU  - Radua, J
+AU  - McInnis, M
+AU  - Hidalgo-Mazzei, D
+AU  - Frye, MA
+AU  - Murru, A
+AU  - Vieta, E
+TI  - Automated Speech Analysis in Bipolar Disorder: The CALIBER Study Protocol and Preliminary Results
+T2  - Journal of Clinical Medicine
+PY  - 2024
+VL  - 13
+IS  - 17
+SP  - 4997
+DO  - 10.3390/jcm13174997
+AN  - 39274208
+ER  -
+
+TY  - JOUR
+AU  - Agbavor, F
+AU  - Liang, H
+TI  - Multilingual Prediction of Cognitive Impairment with Large Language Models and Speech Analysis
+T2  - Brain Sciences
+PY  - 2024
+VL  - 14
+IS  - 12
+SP  - 1292
+DO  - 10.3390/brainsci14121292
+AN  - 39766491
+ER  -
+
+TY  - JOUR
+AU  - Seth, P
+AU  - Carretas, R
+AU  - Rudzicz, F
+TI  - The Utility and Implications of Ambient Scribes in Primary Care
+T2  - JMIR AI
+PY  - 2024
+VL  - 3
+SP  - e57673
+DO  - 10.2196/57673
+AN  - 39365655
+ER  -
+
+TY  - JOUR
+AU  - Li, C
+AU  - Xu, W
+AU  - Cohen, T
+AU  - Pakhomov, S
+TI  - Useful blunders: Can automated speech recognition errors improve downstream dementia classification?
+T2  - Journal of Biomedical Informatics
+PY  - 2024
+VL  - 150
+SP  - 104598
+DO  - 10.1016/j.jbi.2024.104598
+AN  - 38253228
+ER  -
+
+TY  - JOUR
+AU  - Shellikeri, S
+AU  - Cho, S
+AU  - Cousins, KAQ
+AU  - Liberman, M
+AU  - Howard, E
+AU  - Balganorth, Y
+AU  - Weintraub, D
+AU  - Spindler, M
+AU  - Deik, A
+AU  - Lee, EB
+AU  - Trojanowski, JQ
+AU  - Irwin, D
+AU  - Wolk, D
+AU  - Grossman, M
+AU  - Nevler, N
+TI  - Natural speech markers of Alzheimer's disease co-pathology in Lewy body dementias
+T2  - Parkinsonism & Related Disorders
+PY  - 2022
+VL  - 102
+SP  - 94
+EP  - 100
+DO  - 10.1016/j.parkreldis.2022.07.023
+AN  - 35985146
+ER  -
+
+TY  - JOUR
+AU  - Belouali, A
+AU  - Gupta, S
+AU  - Sourirajan, V
+AU  - Yu, J
+AU  - Allen, N
+AU  - Alaoui, A
+AU  - Dutton, MA
+AU  - Reinhard, MJ
+TI  - Acoustic and language analysis of speech for suicidal ideation among US veterans
+T2  - BioData Mining
+PY  - 2021
+VL  - 14
+IS  - 1
+SP  - 11
+DO  - 10.1186/s13040-021-00245-y
+AN  - 33531048
+ER  -
+
+TY  - JOUR
+AU  - Robin, J
+AU  - Xu, M
+AU  - Balagopalan, A
+AU  - Novikova, J
+AU  - Kahn, L
+AU  - Oday, A
+AU  - Hejrati, M
+AU  - Hashemifar, S
+AU  - Negahdar, M
+AU  - Simpson, W
+AU  - Teng, E
+TI  - Automated detection of progressive speech changes in early Alzheimer's disease
+T2  - Alzheimer's & Dementia: Diagnosis, Assessment & Disease Monitoring
+PY  - 2023
+VL  - 15
+IS  - 2
+SP  - e12445
+DO  - 10.1002/dad2.12445
+AN  - 37361261
+ER  -
+
+TY  - JOUR
+AU  - Just, SA
+AU  - Brocker, AL
+AU  - Ryazanskaya, G
+AU  - Nenchev, I
+AU  - Schneider, M
+AU  - Bermpohl, F
+AU  - Heinz, A
+AU  - Montag, C
+TI  - Validation of natural language processing methods capturing semantic incoherence in the speech of patients with non-affective psychosis
+T2  - Frontiers in Psychiatry
+PY  - 2023
+VL  - 14
+SP  - 1208856
+DO  - 10.3389/fpsyt.2023.1208856
+AN  - 37564246
+ER  -
+
+TY  - JOUR
+AU  - Voleti, R
+AU  - Liss, JM
+AU  - Berisha, V
+TI  - A Review of Automated Speech and Language Features for Assessment of Cognitive and Thought Disorders
+T2  - IEEE Journal of Selected Topics in Signal Processing
+PY  - 2020
+VL  - 14
+IS  - 2
+SP  - 282
+EP  - 298
+DO  - 10.1109/jstsp.2019.2952087
+AN  - 33907590
+ER  -
+
+TY  - JOUR
+AU  - O'Kane, R
+AU  - Stonehouse-Smith, D
+AU  - Ota, LCU
+AU  - Patel, R
+AU  - Johnson, N
+AU  - Slipper, C
+AU  - Seehra, J
+AU  - Papageorgiou, SN
+AU  - Cobourne, MT
+TI  - Transcription Accuracy of Automatic Speech Recognition for Orthodontic Clinical Records
+T2  - Journal of Dental Research
+PY  - 2026
+VL  - 105
+IS  - 6
+SP  - 737
+EP  - 745
+DO  - 10.1177/00220345251382452
+AN  - 41178647
+ER  -
+
+TY  - JOUR
+AU  - Waisbren, SE
+AU  - Norel, R
+AU  - Agurto, C
+AU  - Singh, S
+AU  - Connor, ZA
+AU  - Ebrahim, MG
+AU  - Cecchi, GA
+TI  - Beyond neuropsychological tests: AI speech analysis in PKU
+T2  - Journal of Inherited Metabolic Disease
+PY  - 2025
+VL  - 48
+IS  - 1
+SP  - e12831
+DO  - 10.1002/jimd.12831
+AN  - 39692473
+ER  -
+
+TY  - JOUR
+AU  - Subert, M
+AU  - Novotny, M
+AU  - Tykalova, T
+AU  - Srpova, B
+AU  - Friedova, L
+AU  - Uher, T
+AU  - Horakova, D
+AU  - Rusz, J
+TI  - Lexical and syntactic deficits analyzed via automated natural language processing: the new monitoring tool in multiple sclerosis
+T2  - Therapeutic Advances in Neurological Disorders
+PY  - 2023
+VL  - 16
+SP  - 17562864231180719
+DO  - 10.1177/17562864231180719
+AN  - 37384113
+ER  -
+
+TY  - JOUR
+AU  - Garcia-Molina, JT
+AU  - Downey, M
+AU  - Mendez, E
+AU  - Figueroa-Barra, A
+TI  - Diagnostic and transition accuracy of natural language processing in high risk for psychosis individuals: A systematic review
+T2  - Asian Journal of Psychiatry
+PY  - 2025
+VL  - 112
+SP  - 104695
+DO  - 10.1016/j.ajp.2025.104695
+AN  - 40915240
+ER  -
+
+TY  - JOUR
+AU  - Zolnoori, M
+AU  - Zolnour, A
+AU  - Topaz, M
+TI  - ADscreen: A speech processing-based screening system for automatic identification of patients with Alzheimer's disease and related dementia
+T2  - Artificial Intelligence in Medicine
+PY  - 2023
+VL  - 143
+SP  - 102624
+DO  - 10.1016/j.artmed.2023.102624
+AN  - 37673583
+ER  -
+
+TY  - JOUR
+AU  - Zolnoori, M
+TI  - Developing a Multimodal Screening Algorithm for Mild Cognitive Impairment and Early Dementia in Home Health Care: Protocol for a Cross-Sectional Case-Control Study Using Speech Analysis, Large Language Models, and Electronic Health Records
+T2  - JMIR Research Protocols
+PY  - 2026
+VL  - 15
+SP  - e82731
+DO  - 10.2196/82731
+AN  - 41628424
+ER  -
+
+TY  - JOUR
+AU  - Safran, V
+AU  - Lin, S
+AU  - Nateqi, J
+AU  - Martin, AG
+AU  - Smrke, U
+AU  - Arioz, U
+AU  - Plohl, N
+AU  - Rojc, M
+AU  - Bema, D
+AU  - Chavez, M
+AU  - Horvat, M
+AU  - Mlakar, I
+TI  - Multilingual Framework for Risk Assessment and Symptom Tracking (MRAST)
+T2  - Sensors
+PY  - 2024
+VL  - 24
+IS  - 4
+SP  - 1101
+DO  - 10.3390/s24041101
+AN  - 38400259
+ER  -
+
+TY  - JOUR
+AU  - Garcia Molina, JT
+AU  - Gaspar, PA
+AU  - Figueroa-Barra, A
+TI  - Automatic Speech Recognition in Psychiatric Interviews: A Rocket to Diagnostic Support in Psychosis
+T2  - Revista Colombiana de Psiquiatria
+PY  - 2025
+VL  - 54
+IS  - 4
+SP  - 624
+EP  - 631
+DO  - 10.1016/j.rcpeng.2025.11.013
+AN  - 41390185
+ER  -
+
+TY  - JOUR
+AU  - Anderson, TN
+AU  - Mohan, V
+AU  - Gold, JA
+TI  - Ethical considerations for clinical adoption of ambient digital scribe technology
+T2  - Journal of the American Medical Informatics Association
+PY  - 2026
+VL  - 33
+IS  - 3
+SP  - 770
+EP  - 775
+DO  - 10.1093/jamia/ocaf227
+AN  - 41453133
+ER  -
+
+TY  - CONF
+AU  - Xu, S
+AU  - Yang, Z
+AU  - Chakraborty, D
+AU  - Victoria Chua, YH
+AU  - Dauwels, J
+AU  - Thalmann, D
+AU  - Thalmann, NM
+AU  - Tan, BL
+AU  - Chee Keong, JL
+TI  - Automated Verbal and Non-verbal Speech Analysis of Interviews of Individuals with Schizophrenia and Depression
+T2  - Annual International Conference of the IEEE Engineering in Medicine and Biology Society
+PY  - 2019
+VL  - 2019
+SP  - 225
+EP  - 228
+DO  - 10.1109/EMBC.2019.8857071
+AN  - 31945883
+ER  -
+
+TY  - JOUR
+AU  - Girard, JM
+AU  - Jun, D
+AU  - Ong, DC
+AU  - Liebenthal, E
+AU  - Baker, JT
+TI  - Sentiment Analysis of Naturalistic Speech Using Open-Weight Large Language Models
+T2  - Affective Science
+PY  - 2026
+VL  - 7
+IS  - 2
+SP  - 166
+EP  - 180
+DO  - 10.1007/s42761-025-00352-7
+AN  - 42311810
+ER  -
+
+TY  - JOUR
+AU  - Li, H
+AU  - Hung, A
+AU  - Li, M
+AU  - Lu, L
+AU  - Yang, AWH
+TI  - Phytochemistry, pharmacodynamics, and pharmacokinetics of a classic Chinese herbal formula Danggui Beimu Kushen Wan: A review
+T2  - Phytotherapy Research
+PY  - 2021
+VL  - 35
+IS  - 7
+SP  - 3673
+EP  - 3689
+DO  - 10.1002/ptr.7063
+AN  - 33751724
+ER  -
+
+TY  - JOUR
+AU  - Diaz-Asper, C
+AU  - Hauglid, MK
+AU  - Chandler, C
+AU  - Cohen, AS
+AU  - Foltz, PW
+AU  - Elvevag, B
+TI  - A framework for language technologies in behavioral research and clinical applications: Ethical challenges, implications, and solutions
+T2  - American Psychologist
+PY  - 2024
+VL  - 79
+IS  - 1
+SP  - 79
+EP  - 91
+DO  - 10.1037/amp0001195
+AN  - 38236217
+ER  -
+
+TY  - JOUR
+AU  - Ankush, A
+TI  - VoxRad: Building an open-source locally-hosted radiology reporting system
+T2  - Clinical Imaging
+PY  - 2025
+VL  - 119
+SP  - 110414
+DO  - 10.1016/j.clinimag.2025.110414
+AN  - 39884167
+ER  -
+
+TY  - JOUR
+AU  - Clarke, N
+AU  - Foltz, P
+AU  - Garrard, P
+TI  - How to do things with (thousands of) words: Computational approaches to discourse analysis in Alzheimer's disease
+T2  - Cortex
+PY  - 2020
+VL  - 129
+SP  - 446
+EP  - 463
+DO  - 10.1016/j.cortex.2020.05.001
+AN  - 32622173
+ER  -
+
+TY  - JOUR
+AU  - Pevy, N
+AU  - Christensen, H
+AU  - Walker, T
+AU  - Reuber, M
+TI  - Predicting the cause of seizures using features extracted from interactions with a virtual agent
+T2  - Seizure
+PY  - 2024
+VL  - 114
+SP  - 84
+EP  - 89
+DO  - 10.1016/j.seizure.2023.11.022
+AN  - 38091849
+ER  -
+
+TY  - JOUR
+AU  - Kocaballi, AB
+AU  - Coiera, E
+AU  - Tong, HL
+AU  - White, SJ
+AU  - Quiroz, JC
+AU  - Rezazadegan, F
+AU  - Willcock, S
+AU  - Laranjo, L
+TI  - A network model of activities in primary care consultations
+T2  - Journal of the American Medical Informatics Association
+PY  - 2019
+VL  - 26
+IS  - 10
+SP  - 1074
+EP  - 1082
+DO  - 10.1093/jamia/ocz046
+AN  - 31329875
+ER  -
+
+TY  - JOUR
+AU  - Ratana, R
+AU  - Sharifzadeh, H
+AU  - Krishnan, J
+AU  - Pang, S
+TI  - A Comprehensive Review of Computational Methods for Automatic Prediction of Schizophrenia With Insight Into Indigenous Populations
+T2  - Frontiers in Psychiatry
+PY  - 2019
+VL  - 10
+SP  - 659
+DO  - 10.3389/fpsyt.2019.00659
+AN  - 31607962
+ER  -
+
+TY  - JOUR
+AU  - Williams, K
+AU  - Myers, JS
+AU  - Hu, J
+AU  - Manson, A
+AU  - Maliski, SL
+TI  - Psycholinguistic Screening for Cognitive Decline in Cancer Survivors: A Feasibility Study
+T2  - Oncology Nursing Forum
+PY  - 2021
+VL  - 48
+IS  - 5
+SP  - 474
+EP  - 480
+DO  - 10.1188/21.ONF.474-480
+AN  - 34411087
+ER  -
+
+TY  - JOUR
+AU  - Baydili, I
+AU  - Tasci, B
+AU  - Tasci, G
+TI  - Artificial Intelligence in Psychiatry: A Review of Biological and Behavioral Data Analyses
+T2  - Diagnostics
+PY  - 2025
+VL  - 15
+IS  - 4
+SP  - 434
+DO  - 10.3390/diagnostics15040434
+AN  - 40002587
+ER  -
+
+TY  - JOUR
+AU  - Tran, BD
+AU  - Latif, K
+AU  - Reynolds, TL
+AU  - Park, J
+AU  - Elston Lafata, J
+AU  - Tai-Seale, M
+AU  - Zheng, K
+TI  - "Mm-hm," "Uh-uh": are non-lexical conversational sounds deal breakers for the ambient clinical documentation technology?
+T2  - Journal of the American Medical Informatics Association
+PY  - 2023
+VL  - 30
+IS  - 4
+SP  - 703
+EP  - 711
+DO  - 10.1093/jamia/ocad001
+AN  - 36688526
+ER  -
+
+TY  - JOUR
+AU  - Agurto, C
+AU  - Cecchi, GA
+AU  - Norel, R
+AU  - Ostrand, R
+AU  - Kirkpatrick, M
+AU  - Baggott, MJ
+AU  - Wardle, MC
+AU  - Wit, H
+AU  - Bedi, G
+TI  - Detection of acute 3,4-methylenedioxymethamphetamine (MDMA) effects across protocols using automated natural language processing
+T2  - Neuropsychopharmacology
+PY  - 2020
+VL  - 45
+IS  - 5
+SP  - 823
+EP  - 832
+DO  - 10.1038/s41386-020-0620-4
+AN  - 31978933
+ER  -
+
+TY  - JOUR
+AU  - Lin, KH
+AU  - Chang, CP
+AU  - Kuo, CT
+AU  - Hsu, CY
+AU  - Hung, SH
+AU  - Lien, CY
+AU  - Lee, SH
+AU  - Yeh, YC
+AU  - Chu, YC
+TI  - Automatic Speech Recognition and Large Language Models for Multilingual Pathology Report Generation: Proof-of-Concept Study
+T2  - JMIR Formative Research
+PY  - 2026
+VL  - 10
+SP  - e90814
+DO  - 10.2196/90814
+AN  - 42127277
+ER  -
+
+TY  - JOUR
+AU  - Mess, SA
+AU  - Mackey, AJ
+AU  - Yarowsky, DE
+TI  - Artificial Intelligence Scribe and Large Language Model Technology in Healthcare Documentation: Advantages, Limitations, and Recommendations
+T2  - Plastic and Reconstructive Surgery - Global Open
+PY  - 2025
+VL  - 13
+IS  - 1
+SP  - e6450
+DO  - 10.1097/GOX.0000000000006450
+AN  - 39823022
+ER  -
+
+TY  - JOUR
+AU  - Wiegersma, S
+AU  - Nijdam, MJ
+AU  - van Hessen, AJ
+AU  - Truong, KP
+AU  - Veldkamp, BP
+AU  - Olff, M
+TI  - Recognizing hotspots in Brief Eclectic Psychotherapy for PTSD by text and audio mining
+T2  - European Journal of Psychotraumatology
+PY  - 2020
+VL  - 11
+IS  - 1
+SP  - 1726672
+DO  - 10.1080/20008198.2020.1726672
+AN  - 32284819
+ER  -
+
+TY  - JOUR
+AU  - Beltrami, D
+AU  - Gagliardi, G
+AU  - Rossini Favretti, R
+AU  - Ghidoni, E
+AU  - Tamburini, F
+AU  - Calza, L
+TI  - Speech Analysis by Natural Language Processing Techniques: A Possible Tool for Very Early Detection of Cognitive Decline?
+T2  - Frontiers in Aging Neuroscience
+PY  - 2018
+VL  - 10
+SP  - 369
+DO  - 10.3389/fnagi.2018.00369
+AN  - 30483116
+ER  -
+
+TY  - JOUR
+AU  - Quiroz, JC
+AU  - Laranjo, L
+AU  - Kocaballi, AB
+AU  - Briatore, A
+AU  - Berkovsky, S
+AU  - Rezazadegan, D
+AU  - Coiera, E
+TI  - Identifying relevant information in medical conversations to summarize a clinician-patient encounter
+T2  - Health Informatics Journal
+PY  - 2020
+VL  - 26
+IS  - 4
+SP  - 2906
+EP  - 2914
+DO  - 10.1177/1460458220951719
+AN  - 32865113
+ER  -
+
+TY  - JOUR
+AU  - Ahmed, S
+AU  - Yousuf Sadeque, F
+TI  - Clinical Note Generation From Doctor-Patient Conversations Using Parameter-Efficient Fine-Tuning Large Language Models: Comparative Study
+T2  - JMIR Medical Informatics
+PY  - 2026
+VL  - 14
+SP  - e82545
+DO  - 10.2196/82545
+AN  - 42234930
+ER  -
+
+TY  - JOUR
+AU  - Chim, J
+AU  - Pearson, J
+AU  - Schofield, D
+AU  - Liakata, M
+TI  - Evaluating privacy leakages in LLM-driven ambient clinical documentation
+T2  - Frontiers in Digital Health
+PY  - 2026
+VL  - 8
+SP  - 1761624
+DO  - 10.3389/fdgth.2026.1761624
+AN  - 41988159
+ER  -
+
+TY  - JOUR
+AU  - Simani, L
+AU  - Subert, M
+AU  - Uher, T
+AU  - Rusz, J
+AU  - Heuer, L
+AU  - Leavitt, VM
+TI  - Relationships of language features from spontaneous speech to objective and subjective cognition in people with multiple sclerosis
+T2  - Multiple Sclerosis and Related Disorders
+PY  - 2025
+VL  - 104
+SP  - 106849
+DO  - 10.1016/j.msard.2025.106849
+AN  - 41232277
+ER  -
+
+TY  - JOUR
+AU  - Subert, M
+AU  - Tykalova, T
+AU  - Novotny, M
+AU  - Dusek, P
+AU  - Klempir, J
+AU  - Rusz, J
+TI  - Automated analysis of spoken language differentiates multiple system atrophy from Parkinson's disease
+T2  - Journal of Neurology
+PY  - 2025
+VL  - 272
+IS  - 2
+SP  - 113
+DO  - 10.1007/s00415-024-12828-w
+AN  - 39812820
+ER  -
+
+TY  - JOUR
+AU  - Naeim, M
+AU  - Narimani, M
+AU  - Aghajani, S
+TI  - Speech-based computational approaches for classification and symptom monitoring in schizophrenia spectrum disorders: a systematic review and meta-analysis
+T2  - BMC Psychiatry
+PY  - 2026
+VL  - 26
+IS  - 1
+SP  - 277
+DO  - 10.1186/s12888-026-07888-3
+AN  - 41749186
+ER  -
+
+TY  - JOUR
+AU  - Nair, R
+AU  - Hashmi, MM
+AU  - Kassim, SS
+AU  - Singer, A
+TI  - The Current State of Digital Scribes in Primary Care: A Scoping Review
+T2  - Journal of Medical Systems
+PY  - 2026
+VL  - 50
+IS  - 1
+SP  - 2
+DO  - 10.1007/s10916-025-02319-4
+AN  - 41483142
+ER  -
+
+TY  - JOUR
+AU  - Bedi, G
+AU  - Carrillo, F
+AU  - Cecchi, GA
+AU  - Slezak, DF
+AU  - Sigman, M
+AU  - Mota, NB
+AU  - Ribeiro, S
+AU  - Javitt, DC
+AU  - Copelli, M
+AU  - Corcoran, CM
+TI  - Automated analysis of free speech predicts psychosis onset in high-risk youths
+T2  - NPJ Schizophrenia
+PY  - 2015
+VL  - 1
+SP  - 15030
+DO  - 10.1038/npjschz.2015.30
+AN  - 27336038
+ER  -
+
+TY  - JOUR
+AU  - Payne, TH
+AU  - Alonso, WD
+AU  - Markiel, JA
+AU  - Lybarger, K
+AU  - Lordon, R
+AU  - Yetisgen, M
+AU  - Zech, JM
+AU  - White, AA
+TI  - Using voice to create inpatient progress notes: effects on note timeliness, quality, and physician satisfaction
+T2  - JAMIA Open
+PY  - 2018
+VL  - 1
+IS  - 2
+SP  - 218
+EP  - 226
+DO  - 10.1093/jamiaopen/ooy036
+AN  - 31984334
+ER  -
+
+TY  - JOUR
+AU  - Huang, D
+AU  - Kuper, A
+AU  - Whitehead, C
+TI  - A critical discourse analysis of the problem-oriented medical record
+T2  - Advances in Health Sciences Education
+PY  - 2026
+DO  - 10.1007/s10459-026-10532-0
+AN  - 41831141
+ER  -
+
+TY  - JOUR
+AU  - Guzman-Garcia, C
+AU  - Gomez-Tome, M
+AU  - Sanchez-Gonzalez, P
+AU  - Oropesa, I
+AU  - Gomez, EJ
+TI  - Speech-Based Surgical Phase Recognition for Non-Intrusive Surgical Skills' Assessment in Educational Contexts
+T2  - Sensors
+PY  - 2021
+VL  - 21
+IS  - 4
+SP  - 1330
+DO  - 10.3390/s21041330
+AN  - 33668544
+ER  -
+
+TY  - JOUR
+AU  - Worthington, M
+AU  - Efstathiadis, G
+AU  - Yadav, V
+AU  - Galatzer-Levy, I
+AU  - Kott, A
+AU  - Pintilii, E
+AU  - Patel, T
+AU  - Sauder, C
+AU  - Kaul, I
+AU  - Brannan, S
+AU  - Abbas, A
+TI  - Measurement of schizophrenia symptoms through speech analysis from PANSS interview recordings
+T2  - Frontiers in Psychiatry
+PY  - 2025
+VL  - 16
+SP  - 1571647
+DO  - 10.3389/fpsyt.2025.1571647
+AN  - 40630759
+ER  -
+
+TY  - JOUR
+AU  - Biro, JM
+AU  - Handley, JL
+AU  - Mickler, J
+AU  - Reddy, S
+AU  - Kottamasu, V
+AU  - Ratwani, RM
+AU  - Cobb, NK
+TI  - The value of simulation testing for the evaluation of ambient digital scribes: a case report
+T2  - Journal of the American Medical Informatics Association
+PY  - 2025
+VL  - 32
+IS  - 5
+SP  - 928
+EP  - 931
+DO  - 10.1093/jamia/ocaf052
+AN  - 40116912
+ER  -
+
+TY  - JOUR
+AU  - Bell, SM
+AU  - Mirheidari, B
+AU  - Harkness, KAC
+AU  - Richards, E
+AU  - Sikaonga, M
+AU  - Roman, M
+AU  - Gardner, J
+AU  - Lunn, I
+AU  - Ramnarine, I
+AU  - Gupta, U
+AU  - Patel, H
+AU  - Chapman, L
+AU  - Raine, K
+AU  - Illingworth, C
+AU  - Braun, D
+AU  - Christensen, H
+AU  - Blackburn, DJ
+TI  - CognoStroke: Automated Cognitive and Mood Assessment on the Hyper-Acute Stroke Unit
+T2  - Healthcare
+PY  - 2025
+VL  - 13
+IS  - 22
+SP  - 2885
+DO  - 10.3390/healthcare13222885
+AN  - 41302273
+ER  -
+
+TY  - JOUR
+AU  - Tanhaei, M
+TI  - A hybrid large language model framework for structured data entry from code-switched persian clinical speech
+T2  - Scientific Reports
+PY  - 2026
+VL  - 16
+IS  - 1
+SP  - 16958
+DO  - 10.1038/s41598-026-46229-y
+AN  - 41963402
+ER  -
+
+TY  - JOUR
+AU  - Garbey, M
+AU  - Lesport, Q
+AU  - Girma, H
+AU  - Oztosun, G
+AU  - Kaminski, HJ
+TI  - A Quantitative Study of Factors Influencing Myasthenia Gravis Telehealth Examination Score
+T2  - Muscle & Nerve
+PY  - 2025
+VL  - 72
+IS  - 1
+SP  - 34
+EP  - 41
+DO  - 10.1002/mus.28394
+AN  - 40176335
+ER  -
+
+TY  - JOUR
+AU  - Holmlund, TB
+AU  - Chandler, C
+AU  - Foltz, PW
+AU  - Cohen, AS
+AU  - Cheng, J
+AU  - Bernstein, JC
+AU  - Rosenfeld, EP
+AU  - Elvevag, B
+TI  - Applying speech technologies to assess verbal memory in patients with serious mental illness
+T2  - NPJ Digital Medicine
+PY  - 2020
+VL  - 3
+SP  - 33
+DO  - 10.1038/s41746-020-0241-7
+AN  - 32195368
+ER  -
+
+TY  - JOUR
+AU  - Sadeh-Sharvit, S
+AU  - Rego, SA
+AU  - Jefroykin, S
+AU  - Peretz, G
+AU  - Kupershmidt, T
+TI  - A Comparison Between Clinical Guidelines and Real-World Treatment Data in Examining the Use of Session Summaries: Retrospective Study
+T2  - JMIR Formative Research
+PY  - 2022
+VL  - 6
+IS  - 8
+SP  - e39846
+DO  - 10.2196/39846
+AN  - 35972782
+ER  -
+
+TY  - JOUR
+AU  - Lossio-Ventura, JA
+AU  - Frank, S
+AU  - Ringlein, G
+AU  - Bonson, K
+AU  - Olszko, A
+AU  - Knobel, A
+AU  - Pine, DS
+AU  - Freeman, JB
+AU  - Benito, K
+AU  - Jangraw, DC
+AU  - Pereira, F
+TI  - Automated classification of exposure and encourage events in speech data from pediatric OCD treatment
+T2  - JAMIA Open
+PY  - 2025
+VL  - 8
+IS  - 6
+SP  - ooaf127
+DO  - 10.1093/jamiaopen/ooaf127
+AN  - 41394548
+ER  -
+
+TY  - JOUR
+AU  - Xu, W
+AU  - Wang, W
+AU  - Portanova, J
+AU  - Chander, A
+AU  - Campbell, A
+AU  - Pakhomov, S
+AU  - Ben-Zeev, D
+AU  - Cohen, T
+TI  - Fully automated detection of formal thought disorder with Time-series Augmented Representations for Detection of Incoherent Speech (TARDIS)
+T2  - Journal of Biomedical Informatics
+PY  - 2022
+VL  - 126
+SP  - 103998
+DO  - 10.1016/j.jbi.2022.103998
+AN  - 35063668
+ER  -
+
+TY  - JOUR
+AU  - Just, SA
+AU  - Elvevag, B
+AU  - Pandey, S
+AU  - Nenchev, I
+AU  - Brocker, AL
+AU  - Montag, C
+AU  - Morgan, SE
+TI  - Moving beyond word error rate to evaluate automatic speech recognition in clinical samples: Lessons from research into schizophrenia-spectrum disorders
+T2  - Psychiatry Research
+PY  - 2025
+VL  - 352
+SP  - 116690
+DO  - 10.1016/j.psychres.2025.116690
+AN  - 40849998
+ER  -
+
+TY  - JOUR
+AU  - Liu, J
+AU  - Zhou, S
+AU  - Deng, G
+AU  - Ji, M
+AU  - Zhu, X
+AU  - He, X
+AU  - Kuang, Q
+AU  - She, S
+TI  - Speech analytics across the schizophrenia spectrum disorders: multimodal natural language processing and machine learning modelling in a Chinese-speaking population
+T2  - Frontiers in Psychiatry
+PY  - 2026
+VL  - 16
+SP  - 1725859
+DO  - 10.3389/fpsyt.2025.1725859
+AN  - 41568280
+ER  -
+
+TY  - JOUR
+AU  - Woo, M
+AU  - Mishra, P
+AU  - Lin, J
+AU  - Kar, S
+AU  - Deas, N
+AU  - Linduff, C
+AU  - Niu, S
+AU  - Yang, Y
+AU  - McClendon, J
+AU  - Smith, DH
+AU  - Shelton, SL
+AU  - Gainey, CE
+AU  - Gerard, WC
+AU  - Smith, MC
+AU  - Griffin, SF
+AU  - Gimbel, RW
+AU  - Wang, KC
+TI  - Complete and Resilient Documentation for Operational Medical Environments Leveraging Mobile Hands-free Technology in a Systems Approach: Experimental Study
+T2  - JMIR mHealth and uHealth
+PY  - 2021
+VL  - 9
+IS  - 10
+SP  - e32301
+DO  - 10.2196/32301
+AN  - 34636729
+ER  -
+
+TY  - CONF
+AU  - Chen, F
+AU  - Bedmutha, MS
+AU  - Chung, RY
+AU  - Sabin, J
+AU  - Pratt, W
+AU  - Wood, BR
+AU  - Weibel, N
+AU  - Hartzler, AL
+AU  - Cohen, T
+TI  - Toward Automated Detection of Biased Social Signals from the Content of Clinical Conversations
+T2  - AMIA Annual Symposium Proceedings
+PY  - 2025
+VL  - 2024
+SP  - 252
+EP  - 261
+AN  - 40417471
+ER  -
+
+TY  - JOUR
+AU  - Syed, A
+AU  - Mohd Don, Z
+AU  - Ng, CJ
+AU  - Lee, YK
+AU  - Khoo, EM
+AU  - Lee, PY
+AU  - Lim Abdullah, K
+AU  - Zainal, A
+TI  - Using a patient decision aid for insulin initiation in patients with type 2 diabetes: a qualitative analysis of doctor-patient conversations in primary care consultations in Malaysia
+T2  - BMJ Open
+PY  - 2017
+VL  - 7
+IS  - 5
+SP  - e014260
+DO  - 10.1136/bmjopen-2016-014260
+AN  - 28490553
+ER  -
+
+TY  - JOUR
+AU  - Garbey, M
+AU  - Lesport, Q
+AU  - Oztosun, G
+AU  - Ghodasara, V
+AU  - Kaminski, HJ
+AU  - Bayat, E
+TI  - Improving care for amyotrophic lateral sclerosis with artificial intelligence and affective computing
+T2  - Journal of the Neurological Sciences
+PY  - 2025
+VL  - 468
+SP  - 123328
+DO  - 10.1016/j.jns.2024.123328
+AN  - 39615150
+ER  -
+
+TY  - JOUR
+AU  - Su, MH
+AU  - Wang, WC
+AU  - Hsu, YM
+AU  - Hou, SY
+AU  - Chuang, SJ
+AU  - Chang, SS
+TI  - Voice-Based Structured Nursing Documentation Using Automatic Speech Recognition and Large Language Models: Development and Evaluation Study
+T2  - JMIR Nursing
+PY  - 2026
+VL  - 9
+SP  - e88567
+DO  - 10.2196/88567
+AN  - 42247576
+ER  -
+
+TY  - JOUR
+AU  - Liu, YL
+AU  - Li, Y
+AU  - Feng, R
+AU  - Chen, J
+AU  - Wang, Y
+AU  - Chen, YA
+AU  - Ding, N
+AU  - Yuan, J
+AU  - Ling, ZH
+TI  - Beyond manual transcripts: Exploring the potential of automatic speech recognition errors in improving Alzheimer's disease detection
+T2  - Journal of Biomedical Informatics
+PY  - 2026
+VL  - 173
+SP  - 104968
+DO  - 10.1016/j.jbi.2025.104968
+AN  - 41421688
+ER  -
+
+TY  - JOUR
+AU  - Razaghi, M
+AU  - Hafez, A
+AU  - Farina, JM
+AU  - Scalia, IG
+AU  - Pereyra, M
+AU  - Abdelfattah, FE
+AU  - Sheashaa, H
+AU  - Awad, K
+AU  - Lester, SJ
+AU  - Ayoub, C
+AU  - Arsanjani, R
+TI  - Transforming clinical documentation with ambient artificial intelligence (AI) scribes: a narrative review of technology, impact, and implementation
+T2  - Cardiovascular Diagnosis and Therapy
+PY  - 2026
+VL  - 16
+IS  - 1
+SP  - 11
+DO  - 10.21037/cdt-2025-454
+AN  - 41815573
+ER  -
+
+TY  - JOUR
+AU  - Gladysz, M
+AU  - Fiumedinisi, F
+AU  - Burn, F
+AU  - Rommers, N
+AU  - Giovanoli, P
+AU  - Plock, JA
+TI  - AI-Assisted Medical Documentation in a Multilingual Swiss Health Care System: Proof-of-Concept Study
+T2  - JMIR AI
+PY  - 2026
+VL  - 5
+SP  - e77351
+DO  - 10.2196/77351
+AN  - 42247573
+ER  -
+
+TY  - JOUR
+AU  - Choi, ASG
+AU  - Cho, S
+AU  - Nowenstein, I
+TI  - PEEC: The Protected Entities Ethics Checklist for Collecting Speech Data From Vulnerable Clinical Populations
+T2  - Journal of Speech, Language, and Hearing Research
+PY  - 2026
+SP  - 1
+EP  - 21
+DO  - 10.1044/2026_JSLHR-25-00540
+AN  - 42215041
+ER  -
+
+TY  - JOUR
+AU  - Luna, DR
+AU  - Otero, CM
+AU  - Cancio, AH
+AU  - Mazzuoccolo, LD
+AU  - Kowalczuk, VR
+AU  - Rabellino, JM
+AU  - Aineseder, M
+AU  - Frutos, EL
+AU  - Esposito, MI
+AU  - Rusconi Lagarrigue, AB
+AU  - Saguier, A
+AU  - Marin, FE
+AU  - Segalini, A
+AU  - Campos, FA
+AU  - Castano, JM
+AU  - Rubin, L
+AU  - Benitez, SE
+TI  - Evolution of artificial intelligence at Hospital Italiano de Buenos Aires: A retrospective review of experience and lessons learned
+T2  - International Journal of Medical Informatics
+PY  - 2026
+VL  - 214
+SP  - 106403
+DO  - 10.1016/j.ijmedinf.2026.106403
+AN  - 41916095
+ER  -
+
+TY  - JOUR
+AU  - Chen, F
+AU  - Xu, W
+AU  - Li, C
+AU  - Pakhomov, S
+AU  - Cohen, A
+AU  - Bhola, S
+AU  - Yin, S
+AU  - Tang, SX
+AU  - Mackinley, M
+AU  - Palaniyappan, L
+AU  - Ben-Zeev, D
+AU  - Cohen, T
+TI  - Reading between the lines: Combining pause dynamics and semantic coherence for automated assessment of thought disorder
+T2  - Neuropsychologia
+PY  - 2026
+VL  - 228
+SP  - 109473
+DO  - 10.1016/j.neuropsychologia.2026.109473
+AN  - 42061696
+ER  -
+
+TY  - JOUR
+AU  - Aldosari, AM
+AU  - Sharaf, SE
+AU  - Aldosari, FM
+TI  - Role of artificial intelligence in analyzing human behavior and predicting personality traits and personality disorders
+T2  - Scientific Reports
+PY  - 2026
+DO  - 10.1038/s41598-026-51371-8
+AN  - 42120470
+ER  -
+
+TY  - JOUR
+AU  - Wiechmann, D
+AU  - Kerz, E
+AU  - Albrecht, M
+AU  - Qiao, Y
+AU  - Pinho, J
+AU  - Reetz, K
+AU  - Costa, AS
+TI  - Detecting CSF-validated Alzheimer's disease from spontaneous speech in German: an interpretable end-to-end machine-learning framework
+T2  - Frontiers in Neurology
+PY  - 2026
+VL  - 17
+SP  - 1780783
+DO  - 10.3389/fneur.2026.1780783
+AN  - 42037712
+ER  -
+
+TY  - JOUR
+AU  - Zhan, J
+AU  - Moore, D
+AU  - Lu, Y
+AU  - Abbasi, H
+TI  - Inspired Spine Smart Universal Resource Identifier (SURI): An Adaptive AI Framework for Transforming Multilingual Speech Into Structured Medical Reports
+T2  - Cureus
+PY  - 2025
+VL  - 17
+IS  - 3
+SP  - e81243
+DO  - 10.7759/cureus.81243
+AN  - 40291306
+ER  -
