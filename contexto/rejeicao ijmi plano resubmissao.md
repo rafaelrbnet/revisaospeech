@@ -176,31 +176,46 @@ A narrativa atual faz parecer que a scoping review fundamenta o protocolo de Bae
 
 ## 5. Sequência de Ações — Checklist
 
+**Status em 2026-07-25**, após reconciliação do corpus (PR #4 + triagem LLM):
+
 - [ ] Registrar protocolo no PROSPERO (mesmo que retrospectivo — usar data da busca original como data de protocolo)
-- [ ] Executar busca em Scopus com a string acima
-- [ ] Executar busca em Web of Science com a string acima
-- [ ] Executar busca em IEEE Xplore
-- [ ] Executar busca em CINAHL
-- [ ] Importar todos os resultados no Rayyan para deduplicação conjunta
-- [ ] Triagem título/resumo do conjunto expandido (F.E.S. + M.M., com κ)
-- [ ] Atualizar PRISMA-ScR flowchart com os novos números
-- [ ] Aplicar os parágrafos de reposicionamento narrativo
-- [ ] Revisar seção Methods (Information sources) com novo texto
-- [ ] Remover filtro de free full-text do texto e da metodologia
+- [x] Executar busca em Scopus (1.580 registros)
+- [x] Executar busca em Web of Science (1.719 registros, versão corrigida "arrumada")
+- [ ] Executar busca em IEEE Xplore — **buscado (101 registros em `01_exportacoes_brutas/`), mas FORA da contagem oficial de 5.621.** Decidir: incluir como 6ª base ou justificar exclusão explicitamente no texto.
+- [x] Executar busca em CINAHL/EBSCO (586 registros)
+- [x] Importar todos os resultados no Rayyan para deduplicação conjunta (3.189 únicos, via Zotero + Rayyan)
+- [x] Triagem título/resumo do conjunto expandido (dupla revisão humana, κ = 0,78) — **e, adicionalmente, validação por LLM em paralelo (Qwen2.5-Coder 14B via Ollama): 83% sensibilidade direta / 95,8% recall efetivo contra os 24 incluídos — nova contribuição metodológica não prevista no plano original**
+- [x] Atualizar PRISMA-ScR flowchart com os novos números (5.621→3.189→509→35→24, duas etapas de triagem)
+- [ ] **Aplicar os parágrafos de reposicionamento narrativo** (Seção 4 abaixo) — ainda NÃO aplicado; `\citet{BaenaNeto2026}` continua citado nas 4 posições originais, com a mesma inversão lógica identificada como causa D da rejeição
+- [x] Revisar seção Methods (Information sources) com novo texto (6 bases, sem free full-text)
+- [x] Remover filtro de free full-text do texto e da metodologia
 - [ ] Preparar cover letter para o Journal of Biomedical Informatics
 - [ ] Submeter ao JBI como 1ª opção
+
+**Causas da rejeição original — status:**
+
+| Causa | Status |
+|---|---|
+| A. Base de dados única | ✅ Resolvida (6 bases) |
+| B. Ausência de registro PROSPERO | ❌ Ainda pendente |
+| C. Filtro free full-text | ✅ Resolvida |
+| D. Ordem temporal da narrativa (auto-citação) | ❌ Ainda pendente — texto não alterado |
+| E. Corpus pequeno para 1 base | ✅ Resolvida (corpus 130× maior na identificação; note que o **número final de incluídos permanece 24** — ver observação abaixo) |
+
+**Observação de risco:** o corpus de identificação cresceu de 786 → 5.621 registros (7,2×), mas o número de incluídos permanece 24 (17 bases + 7 snowballing) — idêntico ao da submissão rejeitada. Um revisor atento pode questionar por que uma busca 7× maior não gerou nenhum artigo adicional. Vale preparar uma justificativa explícita no texto (critérios de elegibilidade deliberadamente estreitos e específicos — ver 1ª limitação já redigida) ou revisar se algum artigo elegível foi perdido na triagem manual (a validação por LLM aponta 0 falsos negativos diretos contra os 24, mas isso testa apenas recall sobre o conjunto já confirmado, não descarta itens elegíveis nunca promovidos à leitura integral).
 
 ---
 
 ## 6. Próximos Passos de Suporte (Claude)
 
-Pendentes a pedido:
-
 - [ ] Redigir entrada PROSPERO (título, objetivo, critérios, estratégia de busca, equipe)
+- [ ] Aplicar os 3 parágrafos de reposicionamento narrativo (Seção 4) no `main.tex` (PT) e portar para `en-submission`
 - [ ] Redigir cover letter para o Journal of Biomedical Informatics
-- [ ] Revisar texto completo do manuscrito com os ajustes acima aplicados
+- [ ] Decidir e documentar o status do IEEE Xplore (incluir ou justificar exclusão)
+- [ ] Revisão final completa do manuscrito antes da submissão
 
 ---
 
 *Documento gerado em: Junho 2026*  
+*Atualizado em: 2026-07-25 — reconciliação de corpus multi-base + triagem assistida por LLM*  
 *Contexto: Mestrado em Ciência de Dados em Saúde — USF | Projeto Speech Analytics em Saúde*
