@@ -9,8 +9,13 @@
 %% Class: elsarticle.cls (numbered/Vancouver-style references)
 %% NOTE: JBI peer review is single-anonymized -- submit main_names.tex
 %% (full author identification) as the Manuscript there, not this file.
-%% This blind copy is kept in sync for possible reuse with a
-%% double-anonymized venue.
+%% STALE as of 2026-09-03: main_names.tex received the full systematic
+%% review + partial meta-analysis rewrite (title, abstract, Related Work,
+%% Methods/Results/Discussion additions, S25-S32); this blind copy only
+%% has the S25-S32 table rows. Not synced further by deliberate choice
+%% (this file has no near-term use -- JBI needs no blind copy). Re-sync
+%% from main_names.tex before reusing this file for any double-anonymized
+%% venue.
 %%
 
 \documentclass[review,12pt]{elsarticle}
@@ -527,9 +532,19 @@ S21 & Alkhamees \& Alasqah, 2023 & Integr.\ rev. & C & --               & Interc
 S22 & Fagherazzi et al., 2021 & Framework   & D & Vocal pipeline (acoustics+NLP) & Vocal biomarkers of health and emotion & Luxembourg \\
 S23 & Albert et al., 2024    & Scoping rev.\textsuperscript{‡} & D & AI, Speech, NLP & Clinician-patient communication via AI & France  \\
 S24 & Imel et al., 2022      & Report       & D & Sequential neural networks & Emotional valence; human rater agreement & USA         \\
+%% ---- Supplementary meta-analysis search: Axis B (WER) ----
+S25 & Chiu et al., 2018\textsuperscript{‡} & Empirical & B & CTC vs.\ LAS (Google ASR) & WER 20.1\%/18.3\%; real clinical conversations & USA \\
+S26 & Miner et al., 2020     & Empirical    & B & ASR (general-purpose)      & WER 25\%; psychotherapy sessions       & USA           \\
+S27 & Do et al., 2024        & Empirical    & B & 4 commercial ASR engines   & WER 59--99\%; racial disparity (Black vs.\ White patients) & USA \\
+S28 & Yoon et al., 2026      & Empirical    & B & Whisper (fine-tuned)       & WER 22.4\%; Korean telemedicine        & South Korea   \\
+%% ---- Supplementary meta-analysis search: Axis A (F1) ----
+S29 & Belousov et al., 2019\textsuperscript{‡} & Empirical & A & BiLSTM-CRF (n2c2 2018)     & F1 91.2\%; drug-related entities, discharge summaries & UK \\
+S30 & Alsentzer et al., 2019\textsuperscript{‡} & Empirical & A & Clinical BERT              & F1 87.8\%/78.9\%; i2b2 2010/2012       & USA           \\
+S31 & Nath et al., 2022      & Empirical    & A & BiLSTM n-CRF (NEAR)         & F1 89.4\%/80.8\%; i2b2 2010/2012        & Australia     \\
+S32 & Wang \& Yeung et al., 2021 & Empirical & A & BiLSTM-CRF (weakly-supervised) & F1 97.6\%; EMS paramedic reports    & Singapore     \\
 \midrule
 \multicolumn{7}{l}{\footnotesize\parbox{13.5cm}{%
-  \textsuperscript{‡}Preprint/not peer-reviewed (arXiv/medRxiv) --- included as they meet this review's own eligibility criteria IC1--IC4, which admit preprints reporting original development or validation work (see Section~\ref{sec:metodos}).}} \\
+  \textsuperscript{‡}Preprint/not peer-reviewed (arXiv/medRxiv) --- included as they meet this review's own eligibility criteria IC1--IC4, which admit preprints reporting original development or validation work (see Section~\ref{sec:metodos}). S01--S24 were identified by the primary six-database search; S25--S32 were identified by a supplementary targeted search conducted specifically to support the meta-analysis (Section~\ref{sec:metodos}).}} \\
 \end{longtable}
 
 % ---------------------------------------------------------------
