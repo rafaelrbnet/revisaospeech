@@ -1,17 +1,22 @@
 %%
 %% Speech Analytics e Processamento de Linguagem Natural Aplicados à
-%% Comunicação Clínica: Uma Revisão de Escopo
+%% Comunicação Clínica: Uma Revisão Sistemática com Meta-Análise
 %%
 %% Autores: Rafael Baena Neto, Vicente Idalberto Becerra Sablón,
 %%          Fabrício Evangelista dos Santos, Lucas Kenzo Terazzin Ida,
 %%          Murilo Nogueira Minutti
 %%
-%% Periódico-alvo: International Journal of Medical Informatics (IJMI)
-%% APC coberto: Acordo CAPES/Elsevier Read & Publish 2026–2028
-%% Classe: cas-sc.cls v2.4 (coluna única — para submissão/revisão)
+%% Periódico-alvo (versão em inglês, branch en-submission): Journal of
+%% Biomedical Informatics (JBI, Elsevier)
+%% APC: não confirmado -- ver nota na Declaração de Financiamento
+%% Classe: cas-sc.cls v2.4 (coluna única — para revisão interna/defesa)
 %%
-%% NOTA: Este arquivo está em português para revisão interna.
-%% Tradução para o inglês será realizada na etapa final (Gate 4).
+%% NOTA: Este arquivo está em português para revisão interna e uso na
+%% defesa/dissertação. A versão em inglês, com a estrutura e as edições
+%% completas (revisão sistemática + meta-análise dos Eixos A e B, 32
+%% estudos, avaliação de risco de viés JBI), está em artigo/main_names.tex
+%% na branch en-submission -- esta versão em português foi portada a
+%% partir dela em 2026-09-05.
 %%
 
 \documentclass[a4paper,fleqn]{cas-sc}
@@ -52,7 +57,7 @@
 %% Título
 %% ----------------------------------------------------------------
 \title[mode=title]{Speech Analytics e Processamento de Linguagem Natural
-Aplicados à Comunicação Clínica: Uma Revisão de Escopo}
+Aplicados à Comunicação Clínica: Uma Revisão Sistemática com Meta-Análise}
 
 %% ----------------------------------------------------------------
 %% Autores e afiliações
@@ -132,62 +137,66 @@ Aplicados à Comunicação Clínica: Uma Revisão de Escopo}
 %% Resumo — máximo 250 palavras (IJMI)
 %% ----------------------------------------------------------------
 \begin{abstract}
-\textbf{Contexto:}
-A comunicação profissional-paciente constitui uma fonte densa de informação
-clínica que ainda permanece predominantemente não estruturada e subutilizada
-analiticamente. Avanços recentes em Reconhecimento Automático de Fala (ASR),
-Processamento de Linguagem Natural (NLP) e análise de biomarcadores vocais
-têm ampliado a capacidade de extrair dados estruturados a partir de interações
-clínicas na anamnese. Ainda assim, poucos estudos operacionalizam essas
-interações como variáveis mensuráveis derivadas da fala, especialmente no que
-diz respeito a marcadores comunicacionais e comportamentais que podem ser
-utilizados para análise de dados e avaliação de resultados no cuidado do
-paciente.
-
 \textbf{Objetivo:}
-Identificar, sintetizar e avaliar criticamente as evidências sobre a aplicação
-de \textit{Speech Analytics} e NLP à comunicação clínica profissional-paciente,
-mapeando abordagens metodológicas, marcadores identificados, desafios técnicos
-e lacunas para pesquisa futura.
+Fornecer a primeira síntese quantitativa que testa se o \textit{Speech
+Analytics} e o Processamento de Linguagem Natural (NLP) baseados em IA são
+maduros e equitativos o suficiente para uso clínico, por meio de
+meta-análise da acurácia relatada na comunicação profissional-paciente.
 
 \textbf{Métodos:}
-Revisão de escopo seguindo as diretrizes PRISMA-ScR \citep{Tricco2018}
-e JBI \citep{Peters2020}. A busca foi expandida para múltiplas bases de dados eletrônicas indexadas (PubMed/MEDLINE, Scopus, Web of Science, CINAHL/EBSCO, Cochrane Library e Google Scholar) sem filtros de texto completo gratuito, e complementada por busca manual via \textit{snowballing}. O corpus final compreende 24~artigos selecionados a partir de 5.621~registros da busca eletrônica primária (após remoção de 2.432 duplicatas e triagem em duas etapas) e 7 estudos adicionados manualmente por busca ativa, organizados em quatro eixos temáticos: (A)~NLP clínico e extração de entidades
-biomédicas; (B)~documentação clínica automatizada e ASR;
-(C)~comunicação médico-paciente; (D)~biomarcadores vocais e análise multimodal.
+Revisão sistemática conduzida segundo o PRISMA 2020, a partir de uma etapa
+inicial de mapeamento de evidências em PRISMA-ScR. Buscas em seis bases de
+dados (PubMed/MEDLINE, Scopus, Web of Science, CINAHL/EBSCO, Cochrane
+Library, Google Scholar) recuperaram 5.621~registros; 24~estudos foram
+organizados em quatro eixos temáticos: NLP clínico/extração de entidades;
+documentação automatizada/ASR; comunicação médico-paciente; e
+biomarcadores vocais/análise multimodal. O risco de viés foi avaliado com
+as \textit{checklists} de avaliação crítica do JBI. Uma busca suplementar
+direcionada identificou 8~estudos primários adicionais com estimativas
+extraíveis de Taxa de Erro de Palavras (WER) ou F1-score, viabilizando uma
+meta-análise de efeitos aleatórios (transformação arco-seno duplo de
+Freeman--Tukey) para os dois eixos com desfechos comparáveis.
 
 \textbf{Resultados:}
-Os estudos evidenciam avanços consolidados em NLP clínico (modelos baseados
-em \textit{transformers}, BERT lidera o Reconhecimento de Entidades Nomeadas)
-e em transcrição automatizada (WER $\approx$9\% alcançável com
-Whisper/PyAnnote). A comunicação centrada no paciente demonstra impacto
-mensurável em desfechos objetivos de saúde. Marcadores comunicacionais autorreparo,
-engajamento, suporte emocional e indicadores de barreira são identificados
-como preditores de adesão. A análise multimodal
-(acústica\,+\,semântica) permanece em estado inicial; a maioria das
-abordagens foca em automação documental, negligenciando a interação clínica
-como objeto de análise em si.
+O reconhecimento de entidades nomeadas clínico agrupou-se em F1$=$88,9\%
+(IC~95\% 85,3--92,0\%) em seis estudos -- evidência de que essa capacidade
+de IA está pronta para uso clínico. O ASR agrupou-se em WER$=$27,6\%
+(IC~95\% 20,4--35,4\%) em cinco estudos, mas com heterogeneidade completa
+($I^2=100\%$): a acurácia variou de 9,5\% em diálogo ambulatorial geral a
+76\% em conversas de assistência domiciliar de enfermagem, e um estudo
+constatou erro sistematicamente maior para pacientes negros do que para
+pacientes brancos com os mesmos motores de reconhecimento -- uma questão
+de equidade e segurança para o uso clínico de IA. Marcadores de qualidade
+comunicacional predizem adesão, mas permanecem restritos a escalas de
+autorrelato; nenhum estudo ancora isso à própria anamnese clínica.
 
-\textbf{Conclusões:}
-Confirma-se uma lacuna consistente: poucos estudos operacionalizam interações
-clínicas como variáveis mensuráveis derivadas da fala, especialmente
-marcadores comunicacionais e comportamentais extraídos da anamnese. Esta
-revisão fundamenta a necessidade de estudos que integrem \textit{Speech
-Analytics} à análise estruturada da comunicação clínica como fonte de dados
-para monitoramento de adesão e qualidade do cuidado.
-
+\textbf{Conclusão:}
+Esta é, até onde sabemos, a primeira revisão a mostrar quantitativamente
+que a prontidão da IA para aplicações clínicas de fala é desigual e
+específica por população, não uma propriedade genérica da tecnologia: a
+IA de extração de entidades está pronta para uso clínico, enquanto a
+acurácia do ASR -- e a equidade dessa acurácia -- depende de validar cada
+\textit{pipeline} na sua população-alvo antes do uso. A pesquisa em IA
+clínica e a pesquisa em qualidade da comunicação também permanecem
+tradições desconectadas, sem um desfecho comum -- uma agenda de pesquisa
+fundamentada em evidências para os estudos que a medicina precisa antes de
+adotar o \textit{Speech Analytics} na prática assistencial de rotina.
 \end{abstract}
 
 %% ----------------------------------------------------------------
 %% Research Highlights — OBRIGATÓRIO no IJMI (3 itens, máx. 85 caracteres)
 %% ----------------------------------------------------------------
 \begin{highlights}
-\item Modelos BERT lideram NER clínico; WER $\approx$9\% alcançável com
-      pipelines Whisper/PyAnnote
-\item Marcadores comunicacionais (autorreparo, engajamento, barreiras)
-      predizem adesão terapêutica
-\item Lacuna confirmada: interações clínicas raramente operacionalizadas
-      como variáveis derivadas da fala
+\item Primeira meta-análise de \textit{Speech Analytics} baseado em IA na
+      comunicação clínica
+\item NLP clínico está pronto para uso: F1 agrupado de 88,9\% em seis
+      \textit{benchmarks}
+\item Acurácia do ASR varia de 9,5\% a 76\% conforme o contexto clínico
+      ($I^2=100\%$), não é ruído
+\item Erro do ASR é maior para pacientes negros que brancos com os
+      mesmos motores
+\item Fundamenta a validação específica por população antes da
+      implantação clínica de IA
 \end{highlights}
 
 %% ----------------------------------------------------------------
@@ -235,31 +244,54 @@ SUS por meio de \textit{Speech Analytics} foi recentemente proposto
 \citep{BaenaNeto2026}. Esse protocolo reconhece, como requisito
 metodológico central, a ausência de um mapa consolidado de evidências sobre
 a operacionalização da interação clínica como fonte de variáveis
-mensuráveis derivadas da fala. A presente revisão de escopo responde
+mensuráveis derivadas da fala. A presente revisão sistemática responde
 diretamente a esse requisito, fornecendo a síntese sistemática de
 evidências necessária para ancorar o desenho dos estudos empíricos
 prospectivos que constituem a Fase 2 desse programa de pesquisa.
 
-Revisões recentes têm abordado aspectos parcialmente sobrepostos a este
-escopo. \citet{Falcetta2023} identificaram ausência
-de validação prospectiva em sistemas de documentação automática de
-interações clínicas. \citet{Ng2025} avaliaram o desempenho
-técnico de sistemas de ASR para documentação clínica, reportando WER
-entre 8,7\% e mais de 50\% conforme o contexto. \citet{Alabbad2026}
-mapearam aplicações de ASR na saúde na era
-pós-LLM. \citet{Albert2024} realizaram uma revisão de
-escopo sobre métodos de IA, fala e NLP para avaliação da comunicação
-clínico-paciente. Nenhuma dessas revisões, contudo, concentra-se na
-operacionalização da interação clínica como conjunto de \textbf{variáveis
-mensuráveis derivadas da fala}, especialmente marcadores comunicacionais
-e comportamentais (autorreparo, engajamento, barreiras, literacia), como
-objeto de análise em si, independente da documentação ou do diagnóstico.
-É precisamente essa lacuna que a presente revisão se propõe a mapear.
+%% ================================================================
+\section{Trabalhos relacionados}
+\label{sec:relacionados}
 
-Esta revisão bibliográfica tem como objetivo mapear as evidências sobre
-\textit{Speech Analytics} e NLP aplicados à comunicação clínica,
-caracterizando o panorama metodológico e identificando lacunas para
-pesquisas futuras.
+Revisões recentes abordam aspectos que se sobrepõem parcialmente a este
+escopo, mas cada uma critica uma fatia mais estreita do problema do que a
+que esta revisão isola, e nenhuma examina métodos entre subcampos frente a
+uma única unidade clínica de análise.
+\citet{Falcetta2023} revisaram sistematicamente sistemas de escriba
+digital e identificaram a ausência de validação prospectiva em sistemas
+de documentação automática de interações clínicas; sua crítica limita-se
+à prontidão de implantação dos \textit{pipelines} de documentação, não a
+se a interação subjacente é analisada como evento comunicacional.
+\citet{Ng2025} avaliaram o desempenho técnico de sistemas de ASR para
+documentação clínica, reportando WER entre 8,7\% e mais de 50\% conforme
+o contexto; sua comparação entre estudos é puramente psicométrica
+(acurácia de transcrição), sem vincular padrões de erro a construtos
+comunicacionais ou comportamentais.
+\citet{Alabbad2026} mapearam aplicações de ASR na saúde na era pós-LLM,
+organizando o campo por arquitetura técnica (modelos genéricos vs.\
+adaptados ao domínio), não pela função clínica que a transcrição cumpre.
+\citet{Albert2024} é o antecedente metodologicamente mais próximo: uma
+revisão de escopo sobre métodos de IA, fala e NLP para avaliação da
+comunicação clínico-paciente. Sua crítica alcança a camada
+acústico-prosódica, mas, pelo relato dos próprios autores, encontra
+poucos estudos para sustentar uma taxonomia comparativa de métodos frente
+a desfechos comunicacionais.
+Em conjunto, essas quatro revisões criticam desempenho
+\citep{Ng2025,Alabbad2026}, prontidão de implantação \citep{Falcetta2023}
+ou escassez de dados \citep{Albert2024} dentro de seus respectivos
+subcampos, mas nenhuma propõe uma taxonomia para comparar, lado a lado,
+os pontos fortes e as limitações metodológicas do NLP/ASR clínico, da
+mensuração de qualidade comunicacional e dos biomarcadores vocais, nem
+trata a anamnese como a unidade compartilhada contra a qual poderiam ser
+comparados. É precisamente essa crítica comparativa entre eixos que a
+presente revisão empreende.
+
+Esta revisão sistemática tem como objetivo mapear e avaliar criticamente
+as evidências sobre \textit{Speech Analytics} e NLP aplicados à
+comunicação clínica, comparando os pontos fortes e as limitações das
+abordagens metodológicas dominantes em cada eixo, meta-analisando os dois
+eixos para os quais existem desfechos quantitativos comparáveis, e
+identificando lacunas para pesquisas futuras.
 
 %% ================================================================
 \section{Métodos}
@@ -267,11 +299,27 @@ pesquisas futuras.
 
 \subsection{Desenho do estudo}
 
-Esta revisão bibliográfica segue o referencial metodológico proposto por
-\citet{Arksey2005}, refinado por \citet{Levac2010} e pelo Instituto Joanna
-Briggs (JBI) \citep{Peters2020}. A condução e o relato seguem as diretrizes
-PRISMA-ScR (\textit{Preferred Reporting Items for Systematic Reviews and
-Meta-Analyses} extensão para Scoping Reviews) \citep{Tricco2018}.
+Este estudo seguiu um desenho em dois estágios. O mapeamento primário de
+evidências foi construído com a metodologia de revisão de escopo de
+\citet{Arksey2005}, refinada por \citet{Levac2010} e pelo Instituto Joanna
+Briggs (JBI) \citep{Peters2020}, e identificou os 24~estudos (S01--S24)
+que definem os quatro eixos temáticos desta revisão. Para avançar de um
+mapa descritivo para uma síntese crítica e comparativa nos dois eixos com
+desfechos quantitativos diretamente comparáveis na literatura -- extração
+de entidades por NLP clínico (Eixo~A) e transcrição baseada em ASR
+(Eixo~B) --, uma busca suplementar direcionada (Seção~\ref{sec:busca-supl})
+identificou 8~estudos primários adicionais (S25--S32) com estimativas
+pontuais extraíveis, e uma avaliação de risco de viés
+(Seção~\ref{sec:rob}) e uma meta-análise de efeitos aleatórios
+(Seção~\ref{sec:sintese}) foram conduzidas para esses dois eixos. Os
+Eixos~C e~D (comunicação médico-paciente; biomarcadores vocais)
+permaneceram narrativos, pois não foi identificado desfecho quantitativo
+comparável entre os estudos incluídos.
+A condução e o relato do conjunto da revisão seguem a declaração PRISMA
+2020 \citep{Page2021}; a etapa original de mapeamento de evidências é
+adicionalmente relatada frente à extensão PRISMA-ScR \citep{Tricco2018}
+para transparência metodológica quanto à sua origem como revisão de
+escopo.
 
 \subsection{Perguntas de pesquisa}
 
@@ -330,84 +378,41 @@ A base de dados primária foi o PubMed/MEDLINE, na qual foram aplicadas todas as
 
 Foram estabelecidos como filtros eletrônicos gerais o período de publicação entre janeiro de 2014 e 2026, e artigos nos idiomas inglês, espanhol e português. O filtro de texto completo gratuito (\textit{free full text}) foi removido para evitar viés de seleção.
 
-Cada pesquisador utilizou mais de uma string de busca para realizar as pesquisas. As strings específicas utilizadas foram as seguintes:
-
-\begin{enumerate}
-  \item \textbf{String 1 (PLN, Sintomas e Prontuários):}
-        \begin{verbatim}
-("natural language processing"[Title/Abstract])
-AND
-(symptoms[Title/Abstract] OR "patient-reported symptoms"[Title/Abstract])
-AND
-("electronic health records"[Title/Abstract] OR "patient-centered"[Title/Abstract])
-        \end{verbatim}
-
-  \item \textbf{String 2 (Extração de Informação Clínica e NER):}
-        \begin{verbatim}
-("clinical information extraction"[Title/Abstract]
-OR "medical information extraction"[Title/Abstract]
-OR "named entity recognition"[Title/Abstract])
-AND
-("medical free text"[Title/Abstract]
-OR "review"[Title/Abstract]
-OR "patient-generated health data"[Title/Abstract])
-        \end{verbatim}
-
-  \item \textbf{String 3 (Comunicação Clínico-Paciente e Desfechos):}
-        \begin{verbatim}
-("patient-physician communication"[Title/Abstract]
-OR "doctor-patient communication"[Title/Abstract]
-OR "patient-clinician relationship"[Title/Abstract])
-AND
-("intercultural settings"[Title/Abstract]
-OR miscommunication[Title/Abstract]
-OR "healthcare outcomes"[Title/Abstract]
-OR "shared decision-making"[Title/Abstract]
-OR "communication quality scale"[Title/Abstract])
-        \end{verbatim}
-
-  \item \textbf{String 4 (Biomarcadores Vocais e Speech Analytics):}
-        \begin{verbatim}
-("vocal biomarkers"[Title/Abstract] OR "speech analytics"[Title/Abstract])
-AND
-("clinical practice"[Title/Abstract]
-OR "voice for health"[Title/Abstract]
-OR "SUS"[Title/Abstract])
-        \end{verbatim}
-
-  \item \textbf{String 5 (NLP, Speech e Revisões):}
-        \begin{verbatim}
-(("Applying natural language processing"[Title/Abstract])
-  AND ("Systematic review"[Title/Abstract]))
-OR
-(("Identifying Topics"[Title/Abstract])
-  AND ("Natural Language Processing Methods"[Title/Abstract]))
-OR
-(("Automatic speech recognition"[Title/Abstract])
-  AND ("patient-clinician conversations"[Title/Abstract]))
-        \end{verbatim}
-\end{enumerate}
-
-Adicionalmente, foi executada uma busca abrangente utilizando a seguinte string geral unificada:
-
-\begin{verbatim}
-("speech analytics" OR "speech analysis" OR "speech recognition"
-OR "automatic speech recognition" OR ASR OR "digital scribe"
-OR "clinical transcription" OR "clinical documentation" OR "vocal biomarkers"
-OR "healthcare conversations" OR "doctor-patient conversations"
-OR "patient-doctor conversations")
-AND
-("natural language processing" OR NLP OR "large language model" OR LLM
-OR "information extraction" OR "clinical information extraction"
-OR "named entity recognition" OR NER OR "relation extraction" OR "text mining"
-OR "conversation analysis" OR "topic modeling" OR "SOAP note" OR "SOAP notes")
-AND
-(healthcare OR clinical OR medicine OR medical OR physician OR clinician
-OR doctor OR patient OR "electronic health record" OR EHR OR hospital
-OR outpatient)
-\end{verbatim}
+As cinco strings temáticas (NLP/sintomas/prontuário; extração de informação
+clínica/NER; comunicação médico-paciente/desfechos; biomarcadores
+vocais/speech analytics; revisões sistemáticas de NLP/speech) e a string
+geral unificada combinaram terminologia de Speech Analytics/ASR/NLP com um
+filtro de contexto clínico (healthcare, clinical, physician, patient, EHR,
+hospital, outpatient); a sintaxe exata em PubMed/MEDLINE das seis strings,
+e sua adaptação aos códigos de campo de cada base restante, está registrada
+na íntegra no Arquivo Suplementar S1.
 
 Para mitigar a perda de artigos relevantes e enriquecer qualitativamente o corpus, a busca eletrônica foi complementada pelo método de \textit{snowballing} (rastreamento manual de referências ou \textit{backward snowballing}). A partir das revisões sistemáticas e dos artigos fundamentais localizados na busca primária, realizou-se a análise manual de suas listas de referências para identificar e incluir outros estudos que atendem estritamente aos critérios de elegibilidade definidos, assegurando a cobertura de trabalhos chaves de relevância metodológica ou conceitual para a presente revisão.
+
+\subsection{Busca suplementar para o subconjunto de meta-análise}
+\label{sec:busca-supl}
+
+A inspeção interna dos 24~estudos primários (S01--S24) mostrou, no máximo,
+uma estimativa quantitativa utilizável por eixo que atendesse a um padrão
+estrito de extraibilidade (estimativa pontual exata com denominador
+diretamente reportado ou derivável) -- insuficiente para \textit{pooling}.
+Foi, portanto, conduzida uma busca suplementar direcionada (PubMed, Google
+Scholar, arXiv, medRxiv, ACL Anthology; 2014--2026, inglês) por estudos
+primários adicionais, não sendo revisões, que reportassem um WER exato
+(Eixo~B, ASR aplicado a diálogo clínico/profissional-paciente) ou um
+F1-score exato (Eixo~A, NER biomédico aplicado a texto clínico ou gerado
+por pacientes). Os candidatos precisavam atender aos critérios IC1--IC4/
+EC1--EC6 já existentes, além de um novo \textbf{IC5} (estimativa pontual
+exata com denominador); artigos de revisão, \textit{overviews} de
+\textit{shared tasks} agregando múltiplas equipes, e figuras vagas ou em
+faixa foram excluídos para evitar dupla contagem. Um achado,
+\citet{Yeung2021}, já estava no corpus primário, mas havia sido excluído
+sob o EC2 (auditoria de serviços de emergência médica, não interação
+profissional-paciente); foi reclassificado como incluído, não contado
+como novo achado de busca. Os sete restantes (S25--S31) eram genuinamente
+novos e são relatados como um fluxo de identificação distinto
+(Fig.~\ref{fig:prisma}). Os candidatos excluídos e os motivos estão
+listados na seção de Limitações, adiante.
 
 \subsection{Seleção de estudos}
 
@@ -452,16 +457,59 @@ seleção está documentado no fluxograma PRISMA-ScR (Fig.~\ref{fig:prisma}).
 Os dados foram extraídos com formulário padronizado contendo: autor(es), ano,
 país, desenho do estudo, contexto clínico, características da população,
 tecnologia utilizada (modelo ASR, arcabouço NLP, LLM), variáveis clínicas
-extraídas, desfechos reportados, arcabouço ético e limitações.
+extraídas, desfechos reportados, arcabouço ético e limitações. Para os oito
+estudos do subconjunto de meta-análise (S25--S32), foram adicionalmente
+extraídos, de forma literal, a estimativa pontual exata (WER ou F1-score)
+e seu denominador, junto com a unidade em que o denominador foi reportado
+(palavras, turnos de fala, ou arquivos de áudio/documentos) e o tipo de
+corpus (dados clínicos/profissional-paciente reais ou simulados).
+
+\subsection{Avaliação de risco de viés}
+\label{sec:rob}
+
+Os estudos incluídos foram avaliados com a \textit{checklist} de
+avaliação crítica do JBI correspondente ao seu desenho
+\citep{JBI2020Checklists}: para Revisões Sistemáticas (S01, S02, S05, S06,
+S13, S14, S15, S18, S19 -- revisões de escopo avaliadas pela mesma
+\textit{checklist}, já que o JBI não possui instrumento específico para
+esse desenho); para Estudos Quase-Experimentais (S03, S04, S08, S10, S11,
+S16, S20, S26, S27, S28, S31, S32); e para Texto e Opinião (S17, S21).
+\textit{Frameworks} sem alegação avaliativa (S09, S22), preprints ainda
+não revisados por pares (S07, S12, S23, S25, S29, S30) e o relatório
+PCORI (S24) não se enquadram em nenhum domínio da \textit{checklist} JBI
+e são relatados como \emph{não avaliados formalmente}, em vez de forçados
+em um instrumento inadequado. Dois revisores avaliaram de forma
+independente, com desacordos resolvidos por um terceiro; os resultados em
+nível de item estão no Arquivo Suplementar S3.
 
 \subsection{Síntese}
+\label{sec:sintese}
 
-Foi realizada uma síntese narrativa. Os achados estão organizados em torno
-dos quatro eixos temáticos definidos nos critérios de elegibilidade:
-(A)~NLP clínico e extração de entidades biomédicas;
-(B)~documentação clínica automatizada e ASR;
-(C)~comunicação médico-paciente; e
-(D)~biomarcadores vocais e análise multimodal.
+Foi realizada uma síntese narrativa para os quatro eixos temáticos,
+organizados conforme definido nos critérios de elegibilidade: (A)~NLP
+clínico e extração de entidades biomédicas; (B)~documentação clínica
+automatizada e ASR; (C)~comunicação médico-paciente; e (D)~biomarcadores
+vocais e análise multimodal.
+
+Para os Eixos~A e~B, os estudos identificados pela busca suplementar
+(Seção~\ref{sec:busca-supl}), junto com a estimativa primária mais
+comparável já presente no eixo correspondente, foram adicionalmente
+sintetizados quantitativamente. Como WER e F1 são proporções limitadas
+em $[0,1]$, cada estimativa foi estabilizada por variância via a
+transformação arco-seno duplo de Freeman--Tukey e combinada sob um
+modelo de efeitos aleatórios (estimador $\tau^2$ de DerSimonian--Laird),
+retransformando a estimativa agrupada e seu IC~95\% para a escala
+percentual; a heterogeneidade foi quantificada com o $Q$ de Cochran e o
+$I^2$. Múltiplos braços de um mesmo estudo avaliados no mesmo corpus
+(ex.: vários motores de ASR num mesmo conjunto de conversas) foram
+agrupados em uma única estimativa por estudo antes do \textit{pooling}
+entre estudos, evitando um erro de unidade de análise. O denominador $n$
+foi extraído diretamente de cada estudo na unidade que ele reportou
+(palavras, turnos, ou arquivos) -- não uniforme entre estudos, uma
+limitação discutida adiante. Dado o $k$ pequeno e a natureza exploratória
+desta síntese, as estimativas agrupadas são relatadas junto às
+estatísticas de heterogeneidade, não como um tamanho de efeito
+definitivo.
 
 %% ================================================================
 \section{Resultados}
@@ -492,9 +540,31 @@ substituta da triagem humana.
 \begin{figure}[h]
   \centering
   \resizebox{\linewidth}{!}{\input{prisma_flow}}
-  \caption{Fluxograma PRISMA-ScR do processo de seleção de estudos.}
+  \caption{Fluxograma da busca primária em seis bases e do processo de
+  triagem (S01--S24). A busca suplementar para o subconjunto de
+  meta-análise (S25--S32, Seção~\ref{sec:busca-supl}) é relatada
+  separadamente no texto, por seguir uma estratégia de identificação
+  distinta e direcionada, não um conjunto fixo de exportações de bases.}
   \label{fig:prisma}
 \end{figure}
+
+A busca suplementar (Seção~\ref{sec:busca-supl}) avaliou 17~candidatos
+adicionais frente ao IC1--IC5: 7~foram incluídos (S25--S31), 1~foi
+reclassificado do corpus primário (S32, \citet{Yeung2021}, previamente
+excluído na triagem por título/resumo sob o EC2), e 9~foram considerados
+e excluídos -- por serem eles mesmos revisões ou \textit{overviews} de
+\textit{shared task} agregando múltiplas equipes (de forma análoga à
+exclusão já aplicada ao S15/Ng2025 no corpus primário), por reportarem
+apenas figuras vagas ou não extraíveis, por abordarem um contexto não
+clínico (ex.: publicações em redes sociais não originadas de uma
+interação profissional-paciente), ou por apresentarem risco não resolvido
+de sobreposição de coorte de pacientes com um estudo já incluído. A lista
+completa de candidatos excluídos e o motivo específico de cada um estão
+no Arquivo Suplementar~S4. O corpus completo desta revisão compreende,
+portanto, 32~estudos: 24~da busca primária (S01--S24, sintetizados
+narrativamente nos quatro eixos) e 8~da busca suplementar (S25--S32,
+adicionalmente sintetizados de forma quantitativa para os Eixos~A e~B,
+Seção~\ref{sec:meta-resultados}).
 
 % ---------------------------------------------------------------
 \subsection{Características dos estudos incluídos}
@@ -547,10 +617,41 @@ S21 & Alkhamees \& Alasqah, 2023 & Rev.\ integr. & C & --               & Barrei
 S22 & Fagherazzi et al., 2021 & Framework   & D & Pipeline vocal (acústica+NLP) & Biomarcadores vocais de saúde e emoção & Luxemburgo  \\
 S23 & Albert et al., 2024    & Scoping rev.\textsuperscript{‡} & D & IA, Speech, NLP & Comunicação clínico-paciente via IA & França  \\
 S24 & Imel et al., 2022      & Relatório    & D & Redes neurais sequenciais  & Valência emocional; concordância humana & EUA          \\
+%% ---- Busca suplementar de meta-análise: Eixo B (WER) ----
+S25 & Chiu et al., 2018\textsuperscript{‡} & Empírico & B & CTC vs.\ LAS (ASR Google) & WER 20,1\%/18,3\%; conversas clínicas reais & EUA \\
+S26 & Miner et al., 2020     & Empírico     & B & ASR (uso geral)            & WER 25\%; sessões de psicoterapia      & EUA           \\
+S27 & Do et al., 2024        & Empírico     & B & 4 motores de ASR comerciais & WER 59--99\%; disparidade racial (pacientes negros vs.\ brancos) & EUA \\
+S28 & Yoon et al., 2026      & Empírico     & B & Whisper (ajuste fino)      & WER 22,4\%; telemedicina coreana       & Coreia do Sul \\
+%% ---- Busca suplementar de meta-análise: Eixo A (F1) ----
+S29 & Belousov et al., 2019\textsuperscript{‡} & Empírico & A & BiLSTM-CRF (n2c2 2018)     & F1 91,2\%; entidades de medicação, sumários de alta & RU \\
+S30 & Alsentzer et al., 2019\textsuperscript{‡} & Empírico & A & Clinical BERT              & F1 87,8\%/78,9\%; i2b2 2010/2012       & EUA           \\
+S31 & Nath et al., 2022      & Empírico     & A & BiLSTM n-CRF (NEAR)         & F1 89,4\%/80,8\%; i2b2 2010/2012        & Austrália     \\
+S32 & Wang \& Yeung et al., 2021 & Empírico & A & BiLSTM-CRF (fracamente supervisionado) & F1 97,6\%; relatórios de paramédicos & Singapura \\
 \midrule
 \multicolumn{7}{l}{\footnotesize\parbox{13.5cm}{%
-  \textsuperscript{‡}Preprint/não peer-reviewed (arXiv/medRxiv) --- incluídos por atenderem IC1--IC4; aceitação de preprints conforme política Elsevier/IJMI.}} \\
+  \textsuperscript{‡}Preprint/não peer-reviewed (arXiv/medRxiv) --- incluídos por atenderem aos critérios de elegibilidade próprios desta revisão (IC1--IC4), que admitem preprints que reportam desenvolvimento ou validação originais (ver Seção~\ref{sec:metodos}). S01--S24 foram identificados pela busca primária em seis bases; S25--S32 foram identificados por uma busca suplementar direcionada, conduzida especificamente para viabilizar a meta-análise (Seção~\ref{sec:metodos}).}} \\
 \end{longtable}
+
+% ---------------------------------------------------------------
+\subsection{Risco de viés}
+\label{sec:rob-resultados}
+% ---------------------------------------------------------------
+
+Dos 32~estudos incluídos, 23~foram formalmente avaliados
+(Seção~\ref{sec:rob}); os 9~restantes (\textit{frameworks} sem alegação
+avaliativa, preprints, e um relatório) não eram avaliáveis e são
+relatados como tal. A qualidade geral entre os 23 foi de moderada a alta:
+as nove revisões sistemáticas/de escopo e a meta-análise pontuaram bem em
+abrangência de busca, mas reportaram de forma inconsistente a avaliação
+de viés de publicação; os doze estudos empíricos/quase-experimentais
+pontuaram bem em validade da mensuração do desfecho, mas frequentemente
+careciam de grupo de comparação ou cegamento (esperado, já que a maioria
+avalia um único algoritmo frente a uma anotação padrão-ouro, não uma
+intervenção controlada); os dois artigos de texto/opinião foram
+internamente consistentes com sua base declarada. Os escores em nível de
+item estão no Arquivo Suplementar~S3. Nenhum estudo foi excluído com base
+apenas nesta avaliação; os achados servem para qualificar as afirmações
+feitas na Discussão.
 
 % ---------------------------------------------------------------
 \subsection{Eixo A —NLP clínico e extração de entidades biomédicas}
@@ -614,6 +715,14 @@ identificada -- apontada por \citet{Navarro2023}
 implantação em sistemas clínicos reais, onde privacidade de dados,
 variabilidade linguística e integração com fluxos de trabalho
 assistenciais permanecem desafios não resolvidos.
+Criticamente, nenhum estudo deste eixo compara diretamente abordagens
+simbólicas e baseadas em \textit{transformers} sob condições clínicas
+equiparadas: o campo abandonou majoritariamente sistemas baseados em
+regras como cTAKES e MedLEE \citep{Wang2018} em favor de
+\textit{transformers}, apoiado apenas em escores agregados de F1/NER,
+sem uma comparação controlada do custo de anotação, das exigências de
+dados e da interpretabilidade que cada paradigma efetivamente sacrifica
+frente ao outro para a implantação à beira do leito.
 
 % ---------------------------------------------------------------
 \subsection{Eixo B —Documentação clínica automatizada e ASR}
@@ -676,6 +785,77 @@ validação clínica prospectiva ainda escassa \citep{vanBuchem2021}.
 A maioria das abordagens direciona o processamento para a automação
 documental, subordinando a análise da qualidade da interação clínica
 à produção do registro estruturado.
+Criticamente, a qualidade da transcrição neste eixo é quase sempre
+reportada como uma figura agregada de WER; apenas \citet{Tran2023}
+desagrega os erros por tipo de \textit{token}, expondo que o WER
+agregado é um proxy pobre para a validade clínica de uma transcrição.
+Esse ponto cego metodológico não é endereçado pelos demais estudos, mais
+sofisticados tecnicamente, deste eixo
+\citep{Krishna2021,Schloss2020,Klusty2025}, o que limita a comparação
+direta de suas cifras de acurácia relatadas.
+
+% ---------------------------------------------------------------
+\subsection{Meta-análise dos desfechos dos Eixos A e B}
+\label{sec:meta-resultados}
+% ---------------------------------------------------------------
+
+\textbf{Eixo B (Taxa de Erro de Palavras).} Cinco estudos primários
+independentes \citep{Tran2023,Klusty2025,Miner2020,Washington2024,Yoon2026}
+reportaram um WER exato com denominador utilizável (Fig.~\ref{fig:forest-wer});
+\citet{Chiu2018} é relatado apenas de forma narrativa, pois não havia
+denominador em nível de palavra disponível para ponderação. O
+\textit{pooling} sob um modelo de efeitos aleatórios produziu um WER
+agrupado de 27,6\% (IC~95\% 20,4--35,4\%), mas com \textbf{heterogeneidade
+completa} ($I^2=100,0\%$, $Q=69.755$, $\tau^2=0,0092$): as estimativas
+abrangem uma ordem de grandeza, de 9,5\% em um corpus ambulatorial geral
+\citep{Tran2023} a 76\% em um corpus de enfermagem em assistência
+domiciliar \citep{Washington2024}, e o valor agrupado cai fora da faixa
+plausível para ao menos dois dos cinco estudos. A cifra agrupada,
+portanto, não é interpretada como um WER ``verdadeiro'' único; a
+heterogeneidade em si é o achado, acompanhando o contexto clínico muito
+mais do que o motor de ASR específico. \citet{Washington2024} atribui
+ainda parte de seu WER elevado a uma \textbf{disparidade racial}: as
+taxas de erro de transcrição foram sistematicamente maiores para
+pacientes negros do que para pacientes brancos nos quatro motores
+testados, com implicações diretas para a implantação ética de Speech
+Analytics baseado em ASR (Seção~\ref{sec:discussao}).
+
+\textbf{Eixo A (F1-score).} Seis estudos primários independentes
+\citep{Sezgin2023,Watabe2025,Belousov2019,Alsentzer2019,Nath2022,Yeung2021}
+reportaram um F1 exato com denominador utilizável (Fig.~\ref{fig:forest-f1}).
+O \textit{pooling} produziu um F1 agrupado de 88,9\% (IC~95\%
+85,3--92,0\%; intervalo de predição de 95\% de 79,0--95,9\%). A
+heterogeneidade foi novamente alta ($I^2=99,2\%$, $Q=615,3$,
+$\tau^2=0,0041$), mas as estimativas se agrupam de forma bem mais
+compacta (76,0--97,6\%) do que no Eixo~B: o NER clínico baseado em
+\textit{transformers} maduro alcança desempenho de extração
+consistentemente bom a excelente entre \textit{benchmarks}, com a
+heterogeneidade refletindo diferenças finas de tipo de entidade e
+dificuldade do conjunto de dados, não oscilações de ordem de grandeza na
+usabilidade. A estimativa agrupada é, consequentemente, mais diretamente
+interpretável como o desempenho esperado para esta classe de modelos do
+que a estimativa do Eixo~B.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\linewidth]{forest_plot_WER_JBI.png}
+  \caption{Forest plot da Taxa de Erro de Palavras (Eixo~B; cinco
+  estudos com estimativa extraível). Losango: estimativa agrupada de
+  efeitos aleatórios. Os rótulos dos estudos trazem a estimativa pontual
+  e o denominador ($n$, na unidade que cada estudo reportou: palavras,
+  turnos de fala, ou arquivos de áudio).}
+  \label{fig:forest-wer}
+\end{figure}
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=\linewidth]{forest_plot_F1_JBI.png}
+  \caption{Forest plot do F1-score (Eixo~A; seis estudos com estimativa
+  extraível). Losango: estimativa agrupada de efeitos aleatórios. Os
+  rótulos dos estudos trazem a estimativa pontual e o denominador
+  ($n$ instâncias/sentenças/documentos).}
+  \label{fig:forest-f1}
+\end{figure}
 
 % ---------------------------------------------------------------
 \subsection{Eixo C —Comunicação médico-paciente}
@@ -764,6 +944,13 @@ qualidade comunicacional adequada durante a interação real
 escalas de autorrelato ou observação direta, sem integração com
 \textit{pipelines} de análise acústico-semântica orientados pela
 estrutura clínica da anamnese.
+Criticamente, todo instrumento levantado neste eixo -- da escala DPCQ de
+14~itens \citep{Shao2025} à codificação de autorreparo por análise de
+conversa \citep{McCabe2018} -- depende de anotação manual ou autorrelato,
+e nenhum foi comparado a uma contrapartida automatizada derivada da fala.
+Este eixo, portanto, estabelece \emph{o quê} medir na comunicação
+clínica com bem mais rigor do que estabelece \emph{como} medi-lo em
+escala.
 
 % ---------------------------------------------------------------
 \subsection{Eixo D —Biomarcadores vocais e análise multimodal}
@@ -822,6 +1009,13 @@ orienta a extração de biomarcadores vocais pela gramática clínica da
 anamnese. A integração entre o modelo propedêutico e o
 \textit{pipeline} acústico-semântico representa a fronteira
 metodológica mais inexplorada desta revisão.
+Criticamente, os dois estudos empíricos deste eixo assumem posições
+metodológicas mutuamente exclusivas: \citet{Fagherazzi2021} processam o
+sinal acústico sem o conteúdo semântico, enquanto \citet{Imel2022}
+processam o conteúdo semântico sem o sinal acústico, e nenhum é validado
+contra a modalidade do outro. O \textit{trade-off} acústico-semântico na
+análise multimodal de fala clínica está, portanto, empiricamente
+\emph{não testado}, não apenas pouco explorado.
 
 %% ================================================================
 \section{Discussão}
@@ -913,12 +1107,36 @@ transcrição derivada de ASR com extração de marcadores comunicacionais
 ancorada no modelo propedêutico de \citet{Porto2019}, testada frente a
 desfechos de adesão e qualidade do cuidado em seguimento longitudinal.
 
+\subsection*{O que a meta-análise acrescenta -- e sua implicação de equidade}
+
+A meta-análise parcial (Seção~\ref{sec:meta-resultados}) refina, em vez de
+derrubar, o quadro qualitativo acima. Para o Eixo~A, seis estudos
+convergem: o NER clínico maduro baseado em \textit{transformers} tem bom
+desempenho (F1 agrupado de 88,9\%) entre \textit{benchmarks} diferentes,
+fechando boa parte da lacuna técnica que revisões narrativas anteriores
+\citep{Navarro2023} atribuíam à imaturidade. Para o Eixo~B, o padrão se
+inverte: cinco estudos produzem um WER agrupado (27,6\%) que não resume
+nada de significativo ($I^2=100\%$; faixa de 9,5--76\%). Isso é, em si, o
+achado, não uma falha: a prontidão do ASR para uso clínico é uma
+propriedade da população e do contexto, não da tecnologia em abstrato.
+O achado de \citet{Washington2024}, de que o erro de transcrição foi
+sistematicamente maior para pacientes negros do que para pacientes
+brancos, nos quatro motores testados, dá a essa heterogeneidade uma
+dimensão de equidade ausente do corpus original: um \textit{pipeline}
+validado em diálogo ambulatorial geral ($\approx$9--10\%,
+\citealp{Tran2023}) não pode ser presumido equivalente para populações
+de assistência domiciliar, com sotaque ou dialeto diferentes. Qualquer
+implantação prospectiva -- incluindo o protocolo que esta revisão
+fundamenta \citep{BaenaNeto2026} -- deve validar a acurácia do ASR na sua
+população-alvo, em vez de herdá-la de um \textit{benchmark}.
+
 \subsection*{Limitações desta revisão}
 
-Esta revisão apresenta três limitações centrais.
+Esta revisão apresenta quatro limitações centrais.
 Primeiro, embora a busca bibliográfica tenha sido amplamente expandida para cobrir múltiplas bases de dados eletrônicas indexadas (PubMed/MEDLINE, Scopus, Web of Science, CINAHL/EBSCO, Cochrane Library e Google Scholar) sem filtros de texto completo gratuito --- um aumento de 7,2 vezes nos registros identificados em relação à busca original em base única ---, a inclusão final manteve o corpus de 17 estudos de bases. A inspeção dos registros excluídos mostra que isso se deve majoritariamente à composição do corpus expandido, não a uma triagem excessivamente restritiva: a maior parte dos registros adicionais foi retornada pelas duas strings temáticas mais gerais (NLP clínico e extração de sintomas; reconhecimento de entidades nomeadas e extração de informação clínica), que indexaram predominantemente estudos de NLP aplicados à detecção de doenças e suporte diagnóstico --- fora do escopo desta revisão --- e foram consequentemente excluídos pelo EC1 (não aborda NLP/ASR de \emph{interações} clínicas) ou EC3 (foco exclusivo em diagnóstico por voz). Esse padrão sugere que a operacionalização da interação clínica como variável mensurável derivada da fala, a lacuna específica mapeada por esta revisão, permanece um nicho estreito e pouco explorado mesmo dentro de um corpus substancialmente maior e de escopo mais amplo.
 Segundo, há viés de idioma: a literatura mapeada é predominantemente em inglês, com sub-representação de estudos conduzidos no contexto de saúde brasileiro e em Português, o que pode subestimar iniciativas locais de Speech Analytics aplicadas ao SUS.
-Terceiro, a heterogeneidade de tipo de estudo, que inclui revisões sistemáticas, estudos empíricos, preprints e modelos conceituais, impede a realização de uma síntese quantitativa ou meta-análise estruturada, limitando também as comparações diretas de qualidade metodológica entre as abordagens.
+Terceiro, a heterogeneidade de tipo de estudo nos Eixos~C e~D --- incluindo revisões sistemáticas, estudos empíricos, preprints e modelos conceituais --- impediu a mesma síntese quantitativa alcançada para os Eixos~A e~B: nenhum par de estudos nesses dois eixos compartilhou um desfecho numérico comparável e extraível, de modo que permanecem narrativos. Isso é uma propriedade da literatura subjacente, não uma escolha metodológica: a busca suplementar (Seção~\ref{sec:busca-supl}) esteve aberta a qualquer desfecho comparável em qualquer eixo, mas não encontrou nenhum para C/D.
+Quarto, a própria meta-análise tem três limitações. (i)~As duas análises agrupadas se apoiam em poucos estudos primários (5 e 6, respectivamente); as estatísticas de heterogeneidade, sobretudo $\tau^2$, são correspondentemente imprecisas, e os resultados são relatados como exploratórios, não confirmatórios. (ii)~O denominador usado para estabilizar a variância não foi uniforme entre os estudos do Eixo~B (palavras para \citealp{Tran2023,Klusty2025,Miner2020}; turnos para \citealp{Washington2024}; arquivos para \citealp{Yoon2026}), o que provavelmente infla a heterogeneidade aparente além da variação clínica real; isso é divulgado, não ocultado, e os \textit{forest plots} (Figs.~\ref{fig:forest-wer}--\ref{fig:forest-f1}) permitem a inspeção por estudo independentemente da estimativa agrupada. (iii)~A busca suplementar que identificou S25--S32 foi direcionada a um desfecho quantitativo específico, não uma repetição da busca primária em seis bases; seu rendimento é relatado com contagem própria, não somado aos 5.621~registros da busca primária, e os candidatos excluídos estão listados no Arquivo Suplementar~S4.
 
 \subsection*{Considerações éticas}
 
@@ -956,48 +1174,42 @@ paciente.
 \section{Conclusão}
 \label{sec:conclusao}
 
-Esta scoping review mapeou o estado da arte em Speech Analytics e
-comunicação clínica com o objetivo de estabelecer a fundamentação
-científica para estudos prospectivos que integrem análise automatizada
-da fala à avaliação da qualidade comunicacional em contextos de
-reabilitação ortopédica.
+Esta revisão sistemática mapeou e, para dois de seus quatro eixos,
+meta-analisou o estado da arte em Speech Analytics e comunicação clínica,
+para estabelecer a fundamentação científica de estudos prospectivos que
+integrem análise automatizada da fala à avaliação da qualidade
+comunicacional em reabilitação ortopédica.
 
-Os quatro eixos temáticos evidenciam avanços consolidados em NLP clínico
-e ASR: pipelines de extração de entidades biomédicas alcançam desempenho
-competitivo em prontuários eletrônicos \citep{Bazoge2023,Koleck2019},
-modelos de reconhecimento de fala como o Whisper \citep{Radford2023}
-viabilizam a transcrição de encontros clínicos em ambiente hospitalar
-\citep{Klusty2025,Ng2025}, e biomarcadores vocais demonstram capacidade
-de capturar estados fisiológicos e emocionais relevantes para o cuidado
-em saúde \citep{Fagherazzi2021,Albert2024}.
-A literatura de comunicação médico-paciente, por sua vez, estabelece
-com consistência que a qualidade relacional do encontro clínico influencia
-a adesão terapêutica e os desfechos de saúde \citep{Kelley2014,Rucinski2022}.
+A evidência é desigual, não uniformemente avançada. A extração de
+entidades biomédicas amadureceu para um desempenho consistentemente bom
+(F1 agrupado de 88,9\% em seis \textit{benchmarks}), mas a acurácia do
+ASR é altamente dependente do contexto (WER agrupado de 27,6\%,
+$I^2=100\%$, variando de 9,5\% a 76\%) e, no único estudo que testou isso,
+mensuravelmente menos acurada para pacientes negros do que para pacientes
+brancos \citep{Washington2024} -- um achado de equidade ausente de
+relatos narrativos anteriores deste campo. A literatura de comunicação
+médico-paciente vincula com consistência a qualidade relacional à adesão
+terapêutica e aos desfechos de saúde \citep{Kelley2014,Rucinski2022}, mas
+a mede exclusivamente por autorrelato.
 
-No entanto, a revisão confirma uma lacuna consistente e específica:
-poucos estudos operacionalizam interações clínicas como fonte de
-variáveis mensuráveis derivadas da fala, especialmente marcadores
-comunicacionais e comportamentais (expressão de dúvida, dor, engajamento,
-barreiras à compreensão) extraídos automaticamente durante a anamnese
-como evento estruturado.
-A maioria das iniciativas trata a fala como insumo para documentação ou
-como sinal para detecção de patologias, sem ancorar a análise no
-referencial semiológico da anamnese \citep{Porto2019}, que define
-o que, na fala, é clinicamente significativo do ponto de vista
-comunicacional.
+Nos quatro eixos, persiste uma lacuna específica: nenhum estudo
+operacionaliza as interações clínicas como fonte de variáveis mensuráveis
+derivadas da fala -- marcadores comunicacionais e comportamentais (dúvida,
+dor, engajamento, barreiras de compreensão) extraídos automaticamente
+durante a anamnese como evento estruturado --, ancorados no referencial
+semiológico que define o que, na fala, é clinicamente significativo
+\citep{Porto2019}. A maioria das iniciativas trata a fala como insumo
+para documentação ou como sinal para detecção de patologias.
 
-Esta lacuna aponta para a necessidade de estudos prospectivos que integrem
-Speech Analytics à análise estruturada da comunicação clínica para
-monitoramento de adesão e qualidade do cuidado em tempo real.
-Tais estudos requerem, além de infraestrutura técnica adequada, um
-protocolo ético robusto que trate a voz como dado biométrico sensível,
-garanta o consentimento informado e preserve a privacidade dos pacientes
-por meio de processamento local dos dados.
-Esta revisão constitui a base de evidências consolidada para a fase empírica
-prospectiva desse programa de pesquisa, delineando os requisitos
-metodológicos que estudos futuros devem endereçar e estabelecendo a
-legitimidade científica de integrar \textit{Speech Analytics} à análise
-estruturada da comunicação clínica no contexto do Sistema Único de Saúde.
+Esta lacuna, agora quantificada e não apenas afirmada, aponta para
+estudos prospectivos que integrem Speech Analytics à análise estruturada
+da comunicação clínica para monitoramento de adesão e qualidade do
+cuidado em tempo real -- validando qualquer componente de ASR na sua
+população-alvo, em vez de herdar a acurácia de um \textit{benchmark}, e
+associando-o a um protocolo ético robusto que trate a voz como dado
+biométrico sensível. Esta revisão constitui a base de evidências
+consolidada para a fase empírica prospectiva desse programa de pesquisa
+no contexto do Sistema Único de Saúde.
 
 %% ================================================================
 \section*{Declarações}
@@ -1005,12 +1217,11 @@ estruturada da comunicação clínica no contexto do Sistema Único de Saúde.
 \subsection*{Financiamento}
 Este estudo não recebeu financiamento de agências de fomento ou entidades
 dos setores público, comercial ou sem fins lucrativos.
-Os custos de processamento do artigo (APC) são dispensados para o autor
-correspondente, afiliado à Universidade São Francisco (USF, Bragança
-Paulista, SP, Brasil), ao abrigo do Acordo de Acesso Aberto firmado entre
-a Coordenação de Aperfeiçoamento de Pessoal de Nível Superior (CAPES)
-e a Elsevier para o período 2026--2028
-(\textit{Read \& Publish Agreement}).
+%% NOTA: a isenção de APC via acordo CAPES/Elsevier NÃO é automática --
+%% o checkout de submissão da AIM cotou EUR 3.140 sem aplicar nenhum
+%% desconto institucional. Não afirmar isenção de APC aqui até que a
+%% cobertura seja confirmada com a biblioteca da USF para o periódico
+%% específico da submissão.
 
 \subsection*{Conflito de interesses}
 Nenhum dos autores possui vínculo de emprego, consultoria, participação
@@ -1036,7 +1247,7 @@ Os dados que suportam os achados desta revisão estão disponíveis da
 seguinte forma:
 (i)~as \textbf{strings completas de busca} por base de dados estão
 registradas no arquivo suplementar~S1 e no repositório público do projeto
-(\url{https://doi.org/10.5281/zenodo.20821063});
+(\url{https://doi.org/10.5281/zenodo.20821064});
 (ii)~o \textbf{formulário de extração de dados} padronizado (campos
 extraídos por estudo, incluindo autores, ano, delineamento, população,
 tecnologia utilizada, desfechos e avaliação de qualidade metodológica)
@@ -1047,7 +1258,12 @@ foram registradas na plataforma Rayyan \citep{Ouzzani2016} e são
 disponibilizadas mediante solicitação ao autor correspondente;
 (iv)~a \textbf{lista completa de estudos incluídos}, com classificação
 por eixo temático e pontuação de qualidade, integra a Tabela~\ref{tab:estudos}
-no corpo do artigo.
+no corpo do artigo;
+(v)~a \textbf{avaliação de risco de viés} em nível de item, para todo
+estudo formalmente avaliado, está disponível como material suplementar~S3;
+(vi)~a \textbf{lista completa de candidatos avaliados e excluídos} do
+subconjunto de meta-análise, com o motivo específico de cada exclusão,
+está disponível como material suplementar~S4.
 Os dados brutos de gravações, transcrições ou registros de pacientes
 não se aplicam a este estudo, que se baseia exclusivamente em literatura
 publicada.

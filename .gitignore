@@ -21,3 +21,13 @@ __pycache__/
 # Compiled manuscript outputs (regenerate from .tex source)
 main_blind.docx
 main_blind.pdf
+
+# LaTeX build artifacts (regenerate with pdflatex/bibtex)
+artigo/*.pdf
+artigo/*.aux
+artigo/*.bbl
+artigo/*.blg
+artigo/*.log
+artigo/*.out
+artigo/*.abs
+artigo/*.spl
