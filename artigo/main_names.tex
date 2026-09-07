@@ -91,9 +91,9 @@ Paulista, SP, 12916-900, Brazil}
 \begin{abstract}
 \textbf{Objective:} To provide the first quantitative synthesis testing
 whether AI-based \textit{Speech Analytics} and Natural Language Processing
-(NLP) are mature and equitable enough for clinical deployment, by
-meta-analysing their reported accuracy in professional-patient
-communication.
+(NLP) are mature enough, and consistently accurate enough across clinical
+settings, for clinical deployment, by meta-analysing their reported
+accuracy in professional-patient communication.
 
 \textbf{Methods:} Systematic review conducted per PRISMA 2020, building on
 an initial PRISMA-ScR evidence-mapping stage. Six-database searches
@@ -112,21 +112,20 @@ comparable outcomes.
 capability is clinically deployment-ready. ASR pooled to WER$=$27.6\%
 (95\% CI 20.4--35.4\%) across five studies but with complete heterogeneity
 ($I^2=100\%$): accuracy ranged from 9.5\% in general outpatient dialogue to
-76\% in home-healthcare nursing conversations, and one study found error
-was systematically higher for Black than White patients on identical
-engines -- an AI equity and safety concern for clinical use.
+76\% in home-healthcare nursing conversations, driven by clinical setting
+far more than by the specific ASR engine.
 Communication-quality markers predict adherence but remain confined to
 self-report scales; no study anchors it to the clinical anamnesis itself.
 
 \textbf{Conclusion:} This is, to our knowledge, the first review to show
 quantitatively that AI readiness for clinical speech applications is
-uneven and population-specific, not a generic technology property:
-entity-extraction AI is deployment-ready, while ASR accuracy -- and the
-equity of that accuracy -- depends on validating each pipeline in its
-target clinical population before use. Clinical-AI and communication-quality
-research also remain disconnected traditions sharing no common outcome --
-an evidence-grounded agenda for the studies medicine needs before adopting
-Speech Analytics into routine care.
+uneven and setting-specific, not a generic technology property:
+entity-extraction AI is deployment-ready, while ASR accuracy depends on
+the clinical setting and must be validated in each target context before
+use, rather than inherited from a benchmark. Clinical-AI and
+communication-quality research also remain disconnected traditions
+sharing no common outcome -- an evidence-grounded agenda for the studies
+medicine needs before adopting Speech Analytics into routine care.
 \end{abstract}
 
 %% ----------------------------------------------------------------
@@ -933,7 +932,7 @@ with communicational marker extraction anchored in the propedeutic model
 of \citet{Porto2019}, tested against adherence and quality-of-care
 outcomes in longitudinal follow-up.
 
-\subsection*{What the meta-analysis adds -- and its equity implication}
+\subsection*{What the meta-analysis adds -- and why ASR accuracy varies so much}
 
 The partial meta-analysis (Section~\ref{sec:meta-results}) refines, rather
 than overturns, the qualitative picture above. For Axis~A, six studies
@@ -942,17 +941,20 @@ converge: mature transformer-based clinical NER performs well (pooled F1
 earlier narrative reviews \citep{Navarro2023} attributed to immaturity. For
 Axis~B, the opposite holds: five studies produce a pooled WER (27.6\%) that
 summarises nothing meaningful ($I^2=100\%$; range 9.5--76\%). This is itself
-the finding, not a failure: ASR readiness for clinical deployment is a
-property of the population and setting, not of the technology in the
-abstract. \citet{Washington2024}'s finding that transcription error was
-systematically higher for Black than White patients, across all four
-engines tested, gives this heterogeneity an equity dimension absent from
-the original corpus: a pipeline validated on general outpatient dialogue
-($\approx$9--10\%, \citealp{Tran2023}) cannot be assumed to perform
-equivalently for home-healthcare, accented, or dialectal populations. Any
-prospective deployment -- including the protocol this review grounds
-\citep{BaenaNeto2026} -- must validate ASR accuracy in its target
-population rather than inherit it from a benchmark.
+the finding, not a failure: ASR readiness for clinical deployment tracks
+the clinical setting -- general outpatient dialogue
+($\approx$9--10\%, \citealp{Tran2023}) vs.\ psychotherapy
+(\citealp{Miner2020}) vs.\ home-healthcare nursing conversations
+(\citealp{Washington2024}) vs.\ telemedicine (\citealp{Yoon2026}) -- far
+more than it tracks the specific engine. Within the home-healthcare study,
+\citet{Washington2024} additionally reports that transcription error was
+higher for Black than White patients across all four engines tested, a
+population-level detail consistent with the same underlying pattern: a
+pipeline's accuracy reflects how well its training data matches the
+population it is applied to. Any prospective deployment -- including the
+protocol this review grounds \citep{BaenaNeto2026} -- must validate ASR
+accuracy in its target setting and population rather than inherit it from
+a benchmark.
 
 \subsection*{Limitations of this review}
 
@@ -1039,10 +1041,11 @@ orthopedic rehabilitation.
 The evidence is uneven, not uniformly advanced. Biomedical entity
 extraction has matured to reliably good performance (pooled F1 88.9\%
 across six benchmarks), but ASR accuracy is highly context-dependent
-(pooled WER 27.6\%, $I^2=100\%$, ranging 9.5--76\%) and, in the one study
-that tested it, measurably less accurate for Black than White patients
-\citep{Washington2024} -- an equity finding absent from prior narrative
-accounts of this field. The physician-patient communication literature
+(pooled WER 27.6\%, $I^2=100\%$, ranging 9.5--76\% across outpatient,
+mental-health, home-healthcare and telemedicine settings) -- a degree of
+variability absent from prior narrative accounts of this field, and one
+that within-setting also tracked patient population in the one study that
+tested it \citep{Washington2024}. The physician-patient communication literature
 consistently links relational quality to therapeutic adherence and health
 outcomes \citep{Kelley2014,Rucinski2022}, but measures it exclusively
 through self-report.
