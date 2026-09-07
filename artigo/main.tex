@@ -140,8 +140,9 @@ Aplicados à Comunicação Clínica: Uma Revisão Sistemática com Meta-Análise
 \textbf{Objetivo:}
 Fornecer a primeira síntese quantitativa que testa se o \textit{Speech
 Analytics} e o Processamento de Linguagem Natural (NLP) baseados em IA são
-maduros e equitativos o suficiente para uso clínico, por meio de
-meta-análise da acurácia relatada na comunicação profissional-paciente.
+maduros o suficiente, e suficientemente consistentes entre contextos
+assistenciais, para uso clínico, por meio de meta-análise da acurácia
+relatada na comunicação profissional-paciente.
 
 \textbf{Métodos:}
 Revisão sistemática conduzida segundo o PRISMA 2020, a partir de uma etapa
@@ -163,20 +164,20 @@ O reconhecimento de entidades nomeadas clínico agrupou-se em F1$=$88,9\%
 de IA está pronta para uso clínico. O ASR agrupou-se em WER$=$27,6\%
 (IC~95\% 20,4--35,4\%) em cinco estudos, mas com heterogeneidade completa
 ($I^2=100\%$): a acurácia variou de 9,5\% em diálogo ambulatorial geral a
-76\% em conversas de assistência domiciliar de enfermagem, e um estudo
-constatou erro sistematicamente maior para pacientes negros do que para
-pacientes brancos com os mesmos motores de reconhecimento -- uma questão
-de equidade e segurança para o uso clínico de IA. Marcadores de qualidade
-comunicacional predizem adesão, mas permanecem restritos a escalas de
-autorrelato; nenhum estudo ancora isso à própria anamnese clínica.
+76\% em conversas de assistência domiciliar de enfermagem, acompanhando o
+contexto assistencial muito mais do que o motor de ASR específico.
+Marcadores de qualidade comunicacional predizem adesão, mas permanecem
+restritos a escalas de autorrelato; nenhum estudo ancora isso à própria
+anamnese clínica.
 
 \textbf{Conclusão:}
 Esta é, até onde sabemos, a primeira revisão a mostrar quantitativamente
 que a prontidão da IA para aplicações clínicas de fala é desigual e
-específica por população, não uma propriedade genérica da tecnologia: a
+específica por contexto, não uma propriedade genérica da tecnologia: a
 IA de extração de entidades está pronta para uso clínico, enquanto a
-acurácia do ASR -- e a equidade dessa acurácia -- depende de validar cada
-\textit{pipeline} na sua população-alvo antes do uso. A pesquisa em IA
+acurácia do ASR depende do contexto assistencial e deve ser validada em
+cada ambiente-alvo antes do uso, em vez de herdada de um
+\textit{benchmark}. A pesquisa em IA
 clínica e a pesquisa em qualidade da comunicação também permanecem
 tradições desconectadas, sem um desfecho comum -- uma agenda de pesquisa
 fundamentada em evidências para os estudos que a medicina precisa antes de
@@ -193,10 +194,10 @@ adotar o \textit{Speech Analytics} na prática assistencial de rotina.
       \textit{benchmarks}
 \item Acurácia do ASR varia de 9,5\% a 76\% conforme o contexto clínico
       ($I^2=100\%$), não é ruído
-\item Erro do ASR é maior para pacientes negros que brancos com os
-      mesmos motores
-\item Fundamenta a validação específica por população antes da
-      implantação clínica de IA
+\item 23 dos 32 estudos formalmente avaliados quanto a risco de viés
+      (checklists JBI)
+\item Fundamenta a validação específica por contexto assistencial antes
+      da implantação clínica de IA
 \end{highlights}
 
 %% ----------------------------------------------------------------
@@ -1107,7 +1108,7 @@ transcrição derivada de ASR com extração de marcadores comunicacionais
 ancorada no modelo propedêutico de \citet{Porto2019}, testada frente a
 desfechos de adesão e qualidade do cuidado em seguimento longitudinal.
 
-\subsection*{O que a meta-análise acrescenta -- e sua implicação de equidade}
+\subsection*{O que a meta-análise acrescenta -- e por que a acurácia do ASR varia tanto}
 
 A meta-análise parcial (Seção~\ref{sec:meta-resultados}) refina, em vez de
 derrubar, o quadro qualitativo acima. Para o Eixo~A, seis estudos
@@ -1117,17 +1118,19 @@ fechando boa parte da lacuna técnica que revisões narrativas anteriores
 \citep{Navarro2023} atribuíam à imaturidade. Para o Eixo~B, o padrão se
 inverte: cinco estudos produzem um WER agrupado (27,6\%) que não resume
 nada de significativo ($I^2=100\%$; faixa de 9,5--76\%). Isso é, em si, o
-achado, não uma falha: a prontidão do ASR para uso clínico é uma
-propriedade da população e do contexto, não da tecnologia em abstrato.
-O achado de \citet{Washington2024}, de que o erro de transcrição foi
-sistematicamente maior para pacientes negros do que para pacientes
-brancos, nos quatro motores testados, dá a essa heterogeneidade uma
-dimensão de equidade ausente do corpus original: um \textit{pipeline}
-validado em diálogo ambulatorial geral ($\approx$9--10\%,
-\citealp{Tran2023}) não pode ser presumido equivalente para populações
-de assistência domiciliar, com sotaque ou dialeto diferentes. Qualquer
-implantação prospectiva -- incluindo o protocolo que esta revisão
-fundamenta \citep{BaenaNeto2026} -- deve validar a acurácia do ASR na sua
+achado, não uma falha: a prontidão do ASR para uso clínico acompanha o
+contexto assistencial -- diálogo ambulatorial geral ($\approx$9--10\%,
+\citealp{Tran2023}) vs.\ psicoterapia (\citealp{Miner2020}) vs.\
+assistência domiciliar de enfermagem (\citealp{Washington2024}) vs.\
+telemedicina (\citealp{Yoon2026}) -- muito mais do que acompanha o motor
+específico. Dentro do estudo de assistência domiciliar, \citet{Washington2024}
+relata adicionalmente que o erro de transcrição foi maior para pacientes
+negros do que para pacientes brancos nos quatro motores testados, um
+detalhe populacional consistente com o mesmo padrão de fundo: a acurácia
+de um \textit{pipeline} reflete o quanto seus dados de treino se
+assemelham à população à qual ele é aplicado. Qualquer implantação
+prospectiva -- incluindo o protocolo que esta revisão fundamenta
+\citep{BaenaNeto2026} -- deve validar a acurácia do ASR no seu contexto e
 população-alvo, em vez de herdá-la de um \textit{benchmark}.
 
 \subsection*{Limitações desta revisão}
@@ -1184,10 +1187,12 @@ A evidência é desigual, não uniformemente avançada. A extração de
 entidades biomédicas amadureceu para um desempenho consistentemente bom
 (F1 agrupado de 88,9\% em seis \textit{benchmarks}), mas a acurácia do
 ASR é altamente dependente do contexto (WER agrupado de 27,6\%,
-$I^2=100\%$, variando de 9,5\% a 76\%) e, no único estudo que testou isso,
-mensuravelmente menos acurada para pacientes negros do que para pacientes
-brancos \citep{Washington2024} -- um achado de equidade ausente de
-relatos narrativos anteriores deste campo. A literatura de comunicação
+$I^2=100\%$, variando de 9,5\% a 76\% entre contextos ambulatorial, de
+saúde mental, de assistência domiciliar e de telemedicina) -- um grau de
+variabilidade ausente de relatos narrativos anteriores deste campo, e
+que, dentro de um mesmo contexto, também acompanhou a população de
+pacientes no único estudo que testou isso \citep{Washington2024}. A
+literatura de comunicação
 médico-paciente vincula com consistência a qualidade relacional à adesão
 terapêutica e aos desfechos de saúde \citep{Kelley2014,Rucinski2022}, mas
 a mede exclusivamente por autorrelato.
