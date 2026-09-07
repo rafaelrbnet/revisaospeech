@@ -34,7 +34,9 @@
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{hyperref}
-\usepackage{xcolor}
+\usepackage{float}
+\usepackage[table]{xcolor}
+\definecolor{rowstripe}{HTML}{EBEBEB}
 \usepackage{tikz}
 
 \hypersetup{colorlinks=true, linkcolor=blue, citecolor=blue, urlcolor=blue}
@@ -89,9 +91,9 @@ Paulista, SP, 12916-900, Brazil}
 %% Abstract
 %% ----------------------------------------------------------------
 \begin{abstract}
-\textbf{Objective:} To provide the first quantitative synthesis testing
-whether AI-based \textit{Speech Analytics} and Natural Language Processing
-(NLP) are mature enough, and consistently accurate enough across clinical
+\textbf{Objective:} To provide a quantitative synthesis testing whether
+AI-based \textit{Speech Analytics} and Natural Language Processing (NLP)
+are mature enough, and consistently accurate enough across clinical
 settings, for clinical deployment, by meta-analysing their reported
 accuracy in professional-patient communication.
 
@@ -108,7 +110,7 @@ Word Error Rate (WER) or F1-score, enabling a random-effects meta-analysis
 comparable outcomes.
 
 \textbf{Results:} Clinical named-entity recognition pooled to F1$=$88.9\%
-(95\% CI 85.3--92.0\%) across six studies -- evidence that this AI
+(95\% CI 85.3--92.0\%) across six studies, evidence that this AI
 capability is clinically deployment-ready. ASR pooled to WER$=$27.6\%
 (95\% CI 20.4--35.4\%) across five studies but with complete heterogeneity
 ($I^2=100\%$): accuracy ranged from 9.5\% in general outpatient dialogue to
@@ -117,14 +119,14 @@ far more than by the specific ASR engine.
 Communication-quality markers predict adherence but remain confined to
 self-report scales; no study anchors it to the clinical anamnesis itself.
 
-\textbf{Conclusion:} This is, to our knowledge, the first review to show
-quantitatively that AI readiness for clinical speech applications is
-uneven and setting-specific, not a generic technology property:
+\textbf{Conclusion:} This review shows quantitatively that AI readiness
+for clinical speech applications is uneven and setting-specific, not a
+generic technology property:
 entity-extraction AI is deployment-ready, while ASR accuracy depends on
 the clinical setting and must be validated in each target context before
 use, rather than inherited from a benchmark. Clinical-AI and
 communication-quality research also remain disconnected traditions
-sharing no common outcome -- an evidence-grounded agenda for the studies
+sharing no common outcome: an evidence-grounded agenda for the studies
 medicine needs before adopting Speech Analytics into routine care.
 \end{abstract}
 
@@ -148,18 +150,18 @@ Digital scribe
 
 Clinical communication is one of the richest and least explored data sources
 in healthcare. In public health systems, anamnesis sessions and therapeutic
-guidance -- verbal interactions with a propedeutic structure defined
-by clinical semiology \citep{Porto2019} -- occur predominantly
+guidance (verbal interactions with a propedeutic structure defined
+by clinical semiology \citep{Porto2019}) occur predominantly
 as analytically unstructured exchanges, rarely converted into measurable
 data \citep{Wang2018,Koleck2019}.
 
 The quality of the professional-patient interaction has a measurable impact
 on adherence and objective clinical outcomes \citep{Kelley2014}. Communication
-barriers -- including health literacy gaps, misaligned expectations and
-miscommunication patterns -- are associated with low therapeutic adherence
+barriers, including health literacy gaps, misaligned expectations and
+miscommunication patterns, are associated with low therapeutic adherence
 and worse prognosis \citep{McCabe2018,Alkhamees2023}.
 
-\textit{Speech Analytics} -- the computational analysis of spoken language --
+\textit{Speech Analytics} (the computational analysis of spoken language)
 offers a pathway to extract structured and measurable indicators from these
 interactions. Recent advances in ASR, particularly transformer-based models
 such as Whisper \citep{Radford2023}, combined with instruction-tuned large
@@ -232,8 +234,8 @@ using the scoping review methodology of \citet{Arksey2005}, refined by
 and identified the 24 studies (S01--S24) that define the four thematic axes
 of this review. To move from a descriptive map to a critical, comparative
 synthesis for the two axes with directly comparable quantitative outcomes in
-the literature -- clinical NLP entity extraction (Axis A) and ASR-based
-transcription (Axis B) -- a supplementary targeted search
+the literature, clinical NLP entity extraction (Axis A) and ASR-based
+transcription (Axis B), a supplementary targeted search
 (Section~\ref{sec:supp-search}) identified 8 additional primary studies
 (S25--S32) reporting extractable point estimates, and a risk-of-bias
 appraisal (Section~\ref{sec:rob}) and random-effects meta-analysis
@@ -343,8 +345,8 @@ of key works of methodological or conceptual relevance to this review.
 
 Within-study inspection of the 24 primary studies (S01--S24) showed at most
 one usable quantitative estimate per axis meeting a strict extractability
-standard (exact point estimate with a derivable denominator) --
-insufficient to pool. A supplementary targeted search (PubMed, Google
+standard (exact point estimate with a derivable denominator): insufficient
+to pool. A supplementary targeted search (PubMed, Google
 Scholar, arXiv, medRxiv, ACL Anthology; 2014--2026, English) was therefore
 conducted for additional primary, non-review studies reporting an exact WER
 (Axis B, ASR on clinical/patient-provider dialogue) or F1-score (Axis A,
@@ -410,7 +412,7 @@ simulated).
 
 Included studies were appraised using the JBI critical appraisal checklist
 matching their design \citep{JBI2020Checklists}: for Systematic Reviews
-(S01, S02, S05, S06, S13, S14, S15, S18, S19 -- scoping reviews appraised
+(S01, S02, S05, S06, S13, S14, S15, S18, S19; scoping reviews appraised
 against the same checklist, as JBI has no distinct scoping-review tool);
 for Quasi-Experimental Studies
 (S03, S04, S08, S10, S11, S16, S20, S26, S27, S28, S31, S32); and for Text
@@ -441,7 +443,7 @@ Cochran's $Q$ and $I^2$. Multiple arms from one study evaluated on the same
 corpus (e.g., several ASR engines on one conversation set) were pooled to a
 single study-level estimate before between-study pooling, avoiding a
 unit-of-analysis error. The denominator $n$ was taken directly from each
-study in whatever unit it reported (words, turns, or files) -- not uniform
+study in whatever unit it reported (words, turns, or files), not uniform
 across studies, a limitation discussed below. Given the small $k$ and the
 exploratory nature of this synthesis, pooled estimates are reported
 alongside heterogeneity statistics rather than as a definitive effect size.
@@ -477,8 +479,8 @@ The LLM-assisted pre-screening exercise correctly flagged 20 of the 24
 included studies as ``include'' (83\% direct sensitivity) and a further 3
 (12.5\%) as ``uncertain'' (forwarded to human review by protocol, not
 discarded), for an effective recall of 95.8\% (23/24). The single false
-negative -- an orthopaedic adherence-metrics study with no NLP/ASR term in
-its title -- was eligible under IC1's broader clause but fell outside the
+negative (an orthopaedic adherence-metrics study with no NLP/ASR term in
+its title) was eligible under IC1's broader clause but fell outside the
 narrower technology-focused criteria used to configure the LLM. This recall
 is comparable to sensitivity figures reported elsewhere for LLM-assisted
 screening \citep{Issaiy2024}, supporting its use as a complementary,
@@ -500,7 +502,7 @@ The supplementary search (Section~\ref{sec:supp-search}) evaluated 17
 additional candidate studies against IC1--IC5: 7 were included (S25--S31),
 1 was reclassified from the primary corpus (S32, \citet{Yeung2021}, previously
 excluded at title/abstract screening under EC2), and 9 were considered but
-excluded -- either because they were themselves reviews or shared-task
+excluded, either because they were themselves reviews or shared-task
 overview papers aggregating multiple teams (analogous to the exclusion
 already applied to S15/Ng2025 in the primary corpus), reported only vague or
 non-extractable figures, addressed a non-clinical context (e.g., social
@@ -520,6 +522,7 @@ for Axes A and B, Section~\ref{sec:meta-results}).
 The 24~studies in the corpus span the period 2014--2025
 (Table~\ref{tab:estudos}).
 
+\rowcolors{2}{white}{rowstripe}
 \begin{longtable}{p{0.65cm} p{2.4cm} p{1.55cm} p{0.55cm} p{2.2cm} p{2.35cm} p{1.4cm}}
 \caption{Characteristics of studies included in the synthesis.}
 \label{tab:estudos}\\
@@ -536,6 +539,7 @@ The 24~studies in the corpus span the period 2014--2025
 \endhead
 \bottomrule
 \endfoot
+\rowcolors{2}{white}{rowstripe}
 %% ---- Axis A: Clinical NLP and biomedical entity extraction ----
 S01 & Bazoge et al., 2023    & Syst.\ rev.  & A & Transformers, BERT         & NER in CDWs; phenotyping               & France        \\
 S02 & Navarro et al., 2023   & Syst.\ rev.  & A & BERT, BioBERT              & Clinical NER (problems, treatments)    & Australia     \\
@@ -576,8 +580,9 @@ S31 & Nath et al., 2022      & Empirical    & A & BiLSTM n-CRF (NEAR)         & 
 S32 & Wang \& Yeung et al., 2021 & Empirical & A & BiLSTM-CRF (weakly-supervised) & F1 97.6\%; EMS paramedic reports    & Singapore     \\
 \midrule
 \multicolumn{7}{l}{\footnotesize\parbox{13.5cm}{%
-  \textsuperscript{‡}Preprint/not peer-reviewed (arXiv/medRxiv) --- included as they meet this review's own eligibility criteria IC1--IC4, which admit preprints reporting original development or validation work (see Section~\ref{sec:metodos}). S01--S24 were identified by the primary six-database search; S25--S32 were identified by a supplementary targeted search conducted specifically to support the meta-analysis (Section~\ref{sec:metodos}).}} \\
+  \textsuperscript{‡}Preprint/not peer-reviewed (arXiv/medRxiv), included as they meet this review's own eligibility criteria IC1--IC4, which admit preprints reporting original development or validation work (see Section~\ref{sec:metodos}). S01--S24 were identified by the primary six-database search; S25--S32 were identified by a supplementary targeted search conducted specifically to support the meta-analysis (Section~\ref{sec:metodos}).}} \\
 \end{longtable}
+\rowcolors{1}{white}{white}
 
 % ---------------------------------------------------------------
 \subsection{Risk of bias}
@@ -598,7 +603,7 @@ Item-level scores are in Supplementary Table~S3. No study was excluded on
 appraisal alone; findings instead qualify the Discussion's claims.
 
 % ---------------------------------------------------------------
-\subsection{Axis A —Clinical NLP and biomedical entity extraction}
+\subsection{Axis A: Clinical NLP and biomedical entity extraction}
 \label{subsec:eixoA}
 % ---------------------------------------------------------------
 
@@ -623,8 +628,8 @@ EHR narratives, confirming feasibility even for subjective dimensions.
 
 Taken together, the studies in Axis~A confirm the technical maturity of
 clinical NLP for biomedical entity extraction, with BERT and its variants
-established as the state of the art. The cross-cutting gap identified --
-highlighted by \citet{Navarro2023} -- is the distance between performance in
+established as the state of the art. The cross-cutting gap identified
+(highlighted by \citet{Navarro2023}) is the distance between performance in
 laboratory settings and deployment in real clinical systems, where data
 privacy, linguistic variability and integration with care workflows remain
 unsolved challenges.
@@ -637,7 +642,7 @@ of the annotation cost, data requirements and interpretability that each
 paradigm actually trades off against the other for bedside deployment.
 
 % ---------------------------------------------------------------
-\subsection{Axis B —Automated clinical documentation and ASR}
+\subsection{Axis B: Automated clinical documentation and ASR}
 \label{subsec:eixoB}
 % ---------------------------------------------------------------
 
@@ -702,6 +707,16 @@ Black than White patients across all four engines tested, with direct
 implications for the ethical deployment of ASR-based Speech Analytics
 (Section~\ref{sec:discussao}).
 
+\begin{figure}[H]
+  \centering
+  \includegraphics[width=\linewidth]{forest_plot_WER_JBI.png}
+  \caption{Forest plot of Word Error Rate (Axis~B; five studies with an
+  extractable estimate). Diamond: random-effects pooled estimate. Study
+  labels give the point estimate and denominator ($n$, in the unit each
+  study reported: words, conversational turns, or audio files).}
+  \label{fig:forest-wer}
+\end{figure}
+
 \textbf{Axis A (F1-score).} Six independent primary studies
 \citep{Sezgin2023,Watabe2025,Belousov2019,Alsentzer2019,Nath2022,Yeung2021}
 reported an exact F1 with a usable denominator (Fig.~\ref{fig:forest-f1}).
@@ -715,17 +730,7 @@ rather than order-of-magnitude swings in usability. The pooled estimate is
 consequently more directly interpretable as expected performance for this
 model class than the Axis~B estimate is.
 
-\begin{figure}[h]
-  \centering
-  \includegraphics[width=\linewidth]{forest_plot_WER_JBI.png}
-  \caption{Forest plot of Word Error Rate (Axis~B; five studies with an
-  extractable estimate). Diamond: random-effects pooled estimate. Study
-  labels give the point estimate and denominator ($n$, in the unit each
-  study reported: words, conversational turns, or audio files).}
-  \label{fig:forest-wer}
-\end{figure}
-
-\begin{figure}[h]
+\begin{figure}[H]
   \centering
   \includegraphics[width=\linewidth]{forest_plot_F1_JBI.png}
   \caption{Forest plot of F1-score (Axis~A; six studies with an extractable
@@ -735,7 +740,7 @@ model class than the Axis~B estimate is.
 \end{figure}
 
 % ---------------------------------------------------------------
-\subsection{Axis C —Physician-patient communication}
+\subsection{Axis C: Physician-patient communication}
 \label{subsec:eixoC}
 % ---------------------------------------------------------------
 
@@ -749,7 +754,7 @@ dimensions of the clinician-patient relationship significantly affect
 measurable clinical results, grounding the case for automatic quality
 metrics of that relationship. \citet{Shao2025} developed the 14-item DPCQ
 (\textit{Doctor-Patient Communication Quality}) scale around emotional
-support and health education -- categories directly usable as targets for
+support and health education, categories directly usable as targets for
 speech-derived automatic metrics. \citet{Rucinski2022}'s systematic review
 shows adherence metrics in orthopaedic care fail by ignoring barriers
 imposed by the healthcare team and system, not only the patient, arguing
@@ -759,7 +764,7 @@ mid-utterance correction) predicts superior treatment adherence, showing
 low-level linguistic dynamics can carry prognostic value.
 \citet{Muscat2020} showed shared decision-making requires actively building
 patient skills through verbal instruction, not passive information
-transfer -- speech monitoring should capture literacy success, not just
+transfer: speech monitoring should capture literacy success, not just
 transfer. \citet{Alkhamees2023} mapped how linguistic disparities and
 authoritarian consultation styles inhibit patients and compromise clinical
 decisions, barriers often invisible to managers in SUS's diverse context
@@ -767,8 +772,8 @@ but potentially identifiable through automated interaction analysis.
 
 The clinical propedeutics systematised by \citet{Porto2019} organises the
 anamnesis as a structured sequence of inquiry elements, defining the
-propedeutic characteristics of the complaint -- location, intensity, quality,
-radiation, triggering and relieving factors, duration and evolution -- as
+propedeutic characteristics of the complaint (location, intensity, quality,
+radiation, triggering and relieving factors, duration and evolution) as
 mandatory semantic targets of diagnostic reasoning. This structure constitutes
 the clinical grammar of verbal interaction: the set of information that the
 clinician must elicit and the patient must verbalise for the anamnesis to
@@ -791,16 +796,16 @@ real interaction (clinical-methodological gap). Measurement remains dependent
 on self-report scales or direct observation, without integration with
 acoustic-semantic analysis \textit{pipelines} guided by the clinical structure
 of the anamnesis.
-Critically, every instrument surveyed in this axis -- from the 14-item DPCQ
+Critically, every instrument surveyed in this axis, from the 14-item DPCQ
 scale \citep{Shao2025} to conversation-analytic self-repair coding
-\citep{McCabe2018} -- depends on manual annotation or self-report, and none
+\citep{McCabe2018}, depends on manual annotation or self-report, and none
 has been benchmarked against an automated, speech-derived counterpart. This
 axis therefore establishes \emph{what} to measure in clinical communication
 with considerably more rigour than it establishes \emph{how} to measure it
 at scale.
 
 % ---------------------------------------------------------------
-\subsection{Axis D —Vocal biomarkers and multimodal analysis}
+\subsection{Axis D: Vocal biomarkers and multimodal analysis}
 \label{subsec:eixoD}
 % ---------------------------------------------------------------
 
@@ -814,13 +819,13 @@ emotional states, showing voice-derived signals function as clinical
 biomarkers carrying analytical information independent of transcription.
 \citet{Imel2022} mapped emotional valence from dialogue transcripts using
 sequential neural networks, reaching human-comparable reliability
-(correlation 0.60) -- but trained and evaluated exclusively on text, never
+(correlation 0.60), but trained and evaluated exclusively on text, never
 processing the audio signal itself. \citet{Albert2024}'s scoping review of
 AI/speech/NLP methods for clinician-patient communication identifies the
 scarcity of studies on non-verbal language, voice tones and silences as
 this axis's unresolved frontier: most approaches focus on transcription and
-semantic analysis, leaving silences, pauses and voice modulation --
-therapeutic and relational components of the anamnesis -- without a
+semantic analysis, leaving silences, pauses and voice modulation
+(therapeutic and relational components of the anamnesis) without a
 consolidated extraction method.
 
 Taken together, the studies in Axis~D reveal a field in an early stage of
@@ -886,7 +891,7 @@ No study in the corpus operationalises the anamnesis as a structured clinical
 event for the automatic extraction of speech-derived communicational and
 behavioural markers.
 The distinction is critical: most studies treat the clinical interaction as a
-\emph{means} -- to produce documentation or detect pathologies -- not as an
+\emph{means} (to produce documentation or detect pathologies) not as an
 \emph{object} of communicational analysis.
 \citet{Krishna2021} and
 \citet{Schloss2020} classify utterances by SOAP structure, not by the
@@ -895,7 +900,7 @@ relational quality of the encounter.
 generative AI, not the communicative behaviour of the healthcare professional
 in real context.
 \citet{Shao2025} and \citet{McCabe2018} describe relevant dimensions of
-communicative quality -- clarity, empathy, comprehension barriers -- but
+communicative quality (clarity, empathy, comprehension barriers) but
 operationalise them through self-report instruments, not through automatically
 extracted speech markers.
 
@@ -919,10 +924,10 @@ engagement, linguistic barriers) anchored in the semiological framework of
 the anamnesis \citep{Porto2019}; and
 (iv)~correlation of these markers with adherence outcomes and quality of care
 in longitudinal follow-up.
-The convergence of requirements identified across the four axes --
-ecological recording conditions, ASR fine-tuned to Brazilian Portuguese,
+The convergence of requirements identified across the four axes
+(ecological recording conditions, ASR fine-tuned to Brazilian Portuguese,
 semiologically anchored marker extraction, and longitudinal outcome
-correlation -- defines the methodological frame that Phase 2 prospective
+correlation) defines the methodological frame that Phase 2 prospective
 studies must address. A protocol meeting this frame has been proposed and
 published for orthopedic rehabilitation in SUS \citep{BaenaNeto2026}. The
 present review provides the evidence synthesis that validates the
@@ -932,7 +937,7 @@ with communicational marker extraction anchored in the propedeutic model
 of \citet{Porto2019}, tested against adherence and quality-of-care
 outcomes in longitudinal follow-up.
 
-\subsection*{What the meta-analysis adds -- and why ASR accuracy varies so much}
+\subsection*{What the meta-analysis adds, and why ASR accuracy varies so much}
 
 The partial meta-analysis (Section~\ref{sec:meta-results}) refines, rather
 than overturns, the qualitative picture above. For Axis~A, six studies
@@ -942,17 +947,17 @@ earlier narrative reviews \citep{Navarro2023} attributed to immaturity. For
 Axis~B, the opposite holds: five studies produce a pooled WER (27.6\%) that
 summarises nothing meaningful ($I^2=100\%$; range 9.5--76\%). This is itself
 the finding, not a failure: ASR readiness for clinical deployment tracks
-the clinical setting -- general outpatient dialogue
+the clinical setting: general outpatient dialogue
 ($\approx$9--10\%, \citealp{Tran2023}) vs.\ psychotherapy
 (\citealp{Miner2020}) vs.\ home-healthcare nursing conversations
-(\citealp{Washington2024}) vs.\ telemedicine (\citealp{Yoon2026}) -- far
+(\citealp{Washington2024}) vs.\ telemedicine (\citealp{Yoon2026}), far
 more than it tracks the specific engine. Within the home-healthcare study,
 \citet{Washington2024} additionally reports that transcription error was
 higher for Black than White patients across all four engines tested, a
 population-level detail consistent with the same underlying pattern: a
 pipeline's accuracy reflects how well its training data matches the
-population it is applied to. Any prospective deployment -- including the
-protocol this review grounds \citep{BaenaNeto2026} -- must validate ASR
+population it is applied to. Any prospective deployment (including the
+protocol this review grounds \citep{BaenaNeto2026}) must validate ASR
 accuracy in its target setting and population rather than inherit it from
 a benchmark.
 
@@ -960,8 +965,8 @@ a benchmark.
 
 This review presents four central limitations.
 First, expanding the literature search to six databases without a free
-full-text filter -- a 7.2-fold increase in identified records over the
-earlier single-database search -- still yielded only 17 database-derived
+full-text filter (a 7.2-fold increase in identified records over the
+earlier single-database search) still yielded only 17 database-derived
 studies. This is attributable to the composition of the expanded corpus,
 not overly restrictive screening: most additional records came from the two
 most general thematic strings (clinical NLP/symptom extraction; NER/clinical
@@ -974,8 +979,8 @@ Second, although the search included English, Spanish, and Portuguese, the
 mapped literature remains predominantly in English, under-representing
 studies from the Brazilian health context and possibly underestimating
 local Speech Analytics initiatives applied to SUS.
-Third, the heterogeneity of study types for Axes~C and~D --- including
-systematic reviews, empirical studies, preprints, and conceptual models ---
+Third, the heterogeneity of study types for Axes~C and~D (including
+systematic reviews, empirical studies, preprints, and conceptual models)
 prevented the same quantitative synthesis achieved for Axes~A and~B: no two
 studies in Axis~C or~D shared a comparable, extractable numeric outcome, so
 these two axes remain narrative. This is a property of the underlying
@@ -1010,7 +1015,7 @@ Research must be conducted in compliance with CNS Resolution
 No.~466/2012 \citep{CNS466_2012} and CNS Resolution No.~510/2016
 \citep{CNS510_2016}, and with Law No.~14.874/2024 \citep{Lei14874_2024},
 which updates the regulatory framework for clinical research in Brazil.
-The Free and Informed Consent Form (TCLE -- \textit{Termo de Consentimento
+The Free and Informed Consent Form (TCLE, \textit{Termo de Consentimento
 Livre e Esclarecido}) is mandatory for voice recording and cannot be waived
 when speech itself constitutes the object of analysis.
 
@@ -1042,7 +1047,7 @@ The evidence is uneven, not uniformly advanced. Biomedical entity
 extraction has matured to reliably good performance (pooled F1 88.9\%
 across six benchmarks), but ASR accuracy is highly context-dependent
 (pooled WER 27.6\%, $I^2=100\%$, ranging 9.5--76\% across outpatient,
-mental-health, home-healthcare and telemedicine settings) -- a degree of
+mental-health, home-healthcare and telemedicine settings), a degree of
 variability absent from prior narrative accounts of this field, and one
 that within-setting also tracked patient population in the one study that
 tested it \citep{Washington2024}. The physician-patient communication literature
@@ -1051,10 +1056,10 @@ outcomes \citep{Kelley2014,Rucinski2022}, but measures it exclusively
 through self-report.
 
 Across all four axes, a specific gap persists: no study operationalises
-clinical interactions as a source of speech-derived measurable variables --
+clinical interactions as a source of speech-derived measurable variables:
 communicational and behavioural markers (doubt, pain, engagement,
 comprehension barriers) automatically extracted during the anamnesis as a
-structured event -- anchored in the semiological framework that defines what,
+structured event, anchored in the semiological framework that defines what,
 in speech, is clinically significant \citep{Porto2019}. Most initiatives
 instead treat speech as input for documentation or as a signal for
 pathology detection.
@@ -1062,7 +1067,7 @@ pathology detection.
 This gap, now quantified rather than only asserted, points to prospective
 studies that integrate Speech Analytics with structured clinical
 communication analysis for real-time adherence monitoring and quality of
-care -- validating any ASR component in its target population rather than
+care, validating any ASR component in its target population rather than
 inheriting benchmark accuracy, and pairing it with a robust ethical
 protocol that treats voice as sensitive biometric data. This review
 constitutes the consolidated evidence base for the prospective empirical
