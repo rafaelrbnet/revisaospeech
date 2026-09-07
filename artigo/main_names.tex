@@ -522,7 +522,6 @@ for Axes A and B, Section~\ref{sec:meta-results}).
 The 24~studies in the corpus span the period 2014--2025
 (Table~\ref{tab:estudos}).
 
-\rowcolors{2}{white}{rowstripe}
 \begin{longtable}{p{0.65cm} p{2.4cm} p{1.55cm} p{0.55cm} p{2.2cm} p{2.35cm} p{1.4cm}}
 \caption{Characteristics of studies included in the synthesis.}
 \label{tab:estudos}\\
@@ -539,50 +538,64 @@ The 24~studies in the corpus span the period 2014--2025
 \endhead
 \bottomrule
 \endfoot
-\rowcolors{2}{white}{rowstripe}
 %% ---- Axis A: Clinical NLP and biomedical entity extraction ----
 S01 & Bazoge et al., 2023    & Syst.\ rev.  & A & Transformers, BERT         & NER in CDWs; phenotyping               & France        \\
+\rowcolor{rowstripe}
 S02 & Navarro et al., 2023   & Syst.\ rev.  & A & BERT, BioBERT              & Clinical NER (problems, treatments)    & Australia     \\
 S03 & Watabe et al., 2025    & Empirical    & A & BERT-CRF                   & F1\,>\,0.8; reported symptoms          & Japan         \\
+\rowcolor{rowstripe}
 S04 & Sezgin et al., 2023    & Empirical    & A & NER + SNOMED CT (zero-shot) & Symptom identification in PGHD        & USA           \\
 S05 & Koleck et al., 2019    & Syst.\ rev.  & A & NLP, classifiers           & Symptom extraction from EHR            & USA           \\
+\rowcolor{rowstripe}
 S06 & Wang et al., 2018      & Lit.\ rev.   & A & cTAKES, MedLEE, ML         & 263 clinical extraction systems        & USA           \\
 %% ---- Axis B: Automated clinical documentation and ASR ----
 S07 & Krishna et al., 2021   & Preprint\textsuperscript{‡} & B & CLUSTER2SENT    & SOAP notes generated from consultations & USA          \\
+\rowcolor{rowstripe}
 S08 & Klusty et al., 2025    & Empirical    & B & Whisper + PyAnnote         & On-premise transcription; privacy      & USA           \\
 S09 & Abbasian et al., 2024  & Framework    & B & Generative AI, RAG         & Groundedness, safety, empathy          & USA           \\
+\rowcolor{rowstripe}
 S10 & Aleksić et al., 2017  & Empirical & B & EHR summarisation & Dashboard for chronic disease & Serbia  \\
 S11 & Tran et al., 2023      & Empirical    & B & General vs.\ specialist ASR & WER; errors in short pronouns         & USA           \\
+\rowcolor{rowstripe}
 S12 & Schloss \& Konam, 2020 & Preprint\textsuperscript{‡} & B & Hierarchical Bi-LSTM & Utterance classification → SOAP  & USA          \\
 S13 & van Buchem et al., 2021 & Scoping rev. & B & Digital scribes (review) & Usability gaps in real clinical use   & Netherlands   \\
+\rowcolor{rowstripe}
 S14 & Falcetta et al., 2023  & Syst.\ rev.  & B & Scribes (review)           & Mapping of 22 scribes; no prospective validation & Brazil \\
 S15 & Ng et al., 2025        & Syst.\ rev.  & B & Clinical ASR (review)      & WER ranged from 8.7\% to $>$50\% by context & Singapore \\
 %% ---- Axis C: Physician-patient communication ----
+\rowcolor{rowstripe}
 S16 & Shao et al., 2025      & Empirical    & C & DPCQ scale (14 items)      & Physician-patient communication quality & China       \\
 S17 & Muscat et al., 2020    & Framework    & C & Shared decision-making     & Health literacy; engagement            & Australia   \\
+\rowcolor{rowstripe}
 S18 & Kelley et al., 2014    & Meta-analysis & C & --                        & Clinical relationship → objective outcomes & USA     \\
 S19 & Rucinski et al., 2022  & Syst.\ rev.  & C & Adherence metrics          & Bilateral adherence in orthopedics     & USA           \\
+\rowcolor{rowstripe}
 S20 & McCabe \& Healey, 2018 & Empirical    & C & Conversation analysis      & Self-repair as adherence predictor     & UK            \\
 S21 & Alkhamees \& Alasqah, 2023 & Integr.\ rev. & C & --               & Intercultural barriers in communication & Saudi A.    \\
 %% ---- Axis D: Vocal biomarkers and multimodal analysis ----
+\rowcolor{rowstripe}
 S22 & Fagherazzi et al., 2021 & Framework   & D & Vocal pipeline (acoustics+NLP) & Vocal biomarkers of health and emotion & Luxembourg \\
 S23 & Albert et al., 2024    & Scoping rev.\textsuperscript{‡} & D & AI, Speech, NLP & Clinician-patient communication via AI & France  \\
+\rowcolor{rowstripe}
 S24 & Imel et al., 2022      & Report       & D & Sequential neural networks & Emotional valence; human rater agreement & USA         \\
 %% ---- Supplementary meta-analysis search: Axis B (WER) ----
 S25 & Chiu et al., 2018\textsuperscript{‡} & Empirical & B & CTC vs.\ LAS (Google ASR) & WER 20.1\%/18.3\%; real clinical conversations & USA \\
+\rowcolor{rowstripe}
 S26 & Miner et al., 2020     & Empirical    & B & ASR (general-purpose)      & WER 25\%; psychotherapy sessions       & USA           \\
 S27 & Do et al., 2024        & Empirical    & B & 4 commercial ASR engines   & WER 59--99\%; racial disparity (Black vs.\ White patients) & USA \\
+\rowcolor{rowstripe}
 S28 & Yoon et al., 2026      & Empirical    & B & Whisper (fine-tuned)       & WER 22.4\%; Korean telemedicine        & South Korea   \\
 %% ---- Supplementary meta-analysis search: Axis A (F1) ----
 S29 & Belousov et al., 2019\textsuperscript{‡} & Empirical & A & BiLSTM-CRF (n2c2 2018)     & F1 91.2\%; drug-related entities, discharge summaries & UK \\
+\rowcolor{rowstripe}
 S30 & Alsentzer et al., 2019\textsuperscript{‡} & Empirical & A & Clinical BERT              & F1 87.8\%/78.9\%; i2b2 2010/2012       & USA           \\
 S31 & Nath et al., 2022      & Empirical    & A & BiLSTM n-CRF (NEAR)         & F1 89.4\%/80.8\%; i2b2 2010/2012        & Australia     \\
+\rowcolor{rowstripe}
 S32 & Wang \& Yeung et al., 2021 & Empirical & A & BiLSTM-CRF (weakly-supervised) & F1 97.6\%; EMS paramedic reports    & Singapore     \\
 \midrule
 \multicolumn{7}{l}{\footnotesize\parbox{13.5cm}{%
   \textsuperscript{‡}Preprint/not peer-reviewed (arXiv/medRxiv), included as they meet this review's own eligibility criteria IC1--IC4, which admit preprints reporting original development or validation work (see Section~\ref{sec:metodos}). S01--S24 were identified by the primary six-database search; S25--S32 were identified by a supplementary targeted search conducted specifically to support the meta-analysis (Section~\ref{sec:metodos}).}} \\
 \end{longtable}
-\rowcolors{1}{white}{white}
 
 % ---------------------------------------------------------------
 \subsection{Risk of bias}
