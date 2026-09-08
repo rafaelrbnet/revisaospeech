@@ -37,7 +37,7 @@
 \usepackage{longtable}
 \usepackage{array}
 \usepackage{hyperref}
-\usepackage{float}
+\usepackage{placeins}
 \definecolor{rowstripe}{HTML}{EBEBEB}
 \usepackage{tikz}
 
@@ -140,11 +140,13 @@ Aplicados à Comunicação Clínica: Uma Revisão Sistemática com Meta-Análise
 %% ----------------------------------------------------------------
 \begin{abstract}
 \textbf{Objetivo:}
-Fornecer uma síntese quantitativa que testa se o \textit{Speech
-Analytics} e o Processamento de Linguagem Natural (NLP) baseados em IA são
-maduros o suficiente, e suficientemente consistentes entre contextos
-assistenciais, para uso clínico, por meio de meta-análise da acurácia
-relatada na comunicação profissional-paciente.
+Mapear e avaliar criticamente as evidências sobre a aplicação de
+\textit{Speech Analytics} e Processamento de Linguagem Natural (NLP)
+baseados em IA à comunicação clínica profissional-paciente, com uma
+síntese quantitativa (meta-análise) focada especificamente na maturidade
+e consistência, entre contextos assistenciais, dos dois desfechos com
+estimativas comparáveis na literatura: extração de entidades clínicas
+(NER) e transcrição automática de fala (ASR).
 
 \textbf{Métodos:}
 Revisão sistemática conduzida segundo o PRISMA 2020, a partir de uma etapa
@@ -162,8 +164,8 @@ Freeman--Tukey) para os dois eixos com desfechos comparáveis.
 
 \textbf{Resultados:}
 O reconhecimento de entidades nomeadas clínico agrupou-se em F1$=$88,9\%
-(IC~95\% 85,3--92,0\%) em seis estudos, evidência de que essa capacidade
-de IA está pronta para uso clínico. O ASR agrupou-se em WER$=$27,6\%
+(IC~95\% 85,3--92,0\%) em seis estudos, evidenciando maturidade técnica
+compatível com uso clínico. O ASR agrupou-se em WER$=$27,6\%
 (IC~95\% 20,4--35,4\%) em cinco estudos, mas com heterogeneidade completa
 ($I^2=100\%$): a acurácia variou de 9,5\% em diálogo ambulatorial geral a
 76\% em conversas de assistência domiciliar de enfermagem, acompanhando o
@@ -176,8 +178,9 @@ anamnese clínica.
 Esta revisão mostra quantitativamente
 que a prontidão da IA para aplicações clínicas de fala é desigual e
 específica por contexto, não uma propriedade genérica da tecnologia: a
-IA de extração de entidades está pronta para uso clínico, enquanto a
-acurácia do ASR depende do contexto assistencial e deve ser validada em
+IA de extração de entidades mostra maturidade técnica compatível com uso
+clínico, enquanto a acurácia do ASR depende do contexto assistencial e
+deve ser validada em
 cada ambiente-alvo antes do uso, em vez de herdada de um
 \textit{benchmark}. A pesquisa em IA
 clínica e a pesquisa em qualidade da comunicação também permanecem
@@ -192,8 +195,8 @@ adotar o \textit{Speech Analytics} na prática assistencial de rotina.
 \begin{highlights}
 \item Meta-análise de \textit{Speech Analytics} baseado em IA na
       comunicação clínica
-\item NLP clínico está pronto para uso: F1 agrupado de 88,9\% em seis
-      \textit{benchmarks}
+\item NLP clínico mostra alta maturidade técnica: F1 agrupado de 88,9\%
+      em seis \textit{benchmarks}
 \item Acurácia do ASR varia de 9,5\% a 76\% conforme o contexto clínico
       ($I^2=100\%$), não é ruído
 \item 23 dos 32 estudos formalmente avaliados quanto a risco de viés
@@ -241,16 +244,12 @@ grandes modelos de linguagem (LLMs) com instruções, reduziram as barreiras
 para implantação de \textit{pipelines} de NLP ponta-a-ponta na saúde
 \citep{Klusty2025}. Ainda assim, a maioria das abordagens existentes visa
 suporte diagnóstico ou automação documental, não tratando a interação clínica
-em si como objeto de análise estruturada \citep{vanBuchem2021}. Um protocolo
-observacional prospectivo para monitoramento da reabilitação ortopédica no
-SUS por meio de \textit{Speech Analytics} foi recentemente proposto
-\citep{BaenaNeto2026}. Esse protocolo reconhece, como requisito
-metodológico central, a ausência de um mapa consolidado de evidências sobre
-a operacionalização da interação clínica como fonte de variáveis
-mensuráveis derivadas da fala. A presente revisão sistemática responde
-diretamente a esse requisito, fornecendo a síntese sistemática de
-evidências necessária para ancorar o desenho dos estudos empíricos
-prospectivos que constituem a Fase 2 desse programa de pesquisa.
+em si como objeto de análise estruturada \citep{vanBuchem2021}. Falta, na
+literatura, um mapa consolidado de evidências sobre a operacionalização da
+interação clínica como fonte de variáveis mensuráveis derivadas da fala.
+Esta revisão sistemática busca preencher essa lacuna, mapeando e avaliando
+criticamente as abordagens existentes de \textit{Speech Analytics} e NLP
+aplicadas à comunicação clínica.
 
 %% ================================================================
 \section{Trabalhos relacionados}
@@ -379,7 +378,7 @@ A busca bibliográfica foi conduzida em múltiplas bases de dados eletrônicas i
 
 A base de dados primária foi o PubMed/MEDLINE, na qual foram aplicadas todas as seis estratégias de busca formuladas (cinco strings especializadas nos eixos temáticos e uma string geral unificada). Para as bases Scopus, Web of Science e CINAHL/EBSCO, executaram-se as cinco strings especializadas. Na Cochrane Library, a busca concentrou-se na String 1 adaptada para campos de título, resumo e palavras-chave (\texttt{:ti,ab,kw}), adequada ao foco da base em ensaios clínicos e intervenções. No Google Scholar, aplicou-se o operador \texttt{allintitle:} nas cinco strings especializadas para respeitar a restrição de 256 caracteres do mecanismo.
 
-Foram estabelecidos como filtros eletrônicos gerais o período de publicação entre janeiro de 2014 e 2026, e artigos nos idiomas inglês, espanhol e português. O filtro de texto completo gratuito (\textit{free full text}) foi removido para evitar viés de seleção.
+Os mesmos limites de data e idioma definidos no critério IC3 (janeiro de 2014 a 2026; inglês, espanhol ou português) foram aplicados diretamente como filtros eletrônicos de busca em cada base. O filtro de texto completo gratuito (\textit{free full text}) foi removido para evitar viés de seleção.
 
 As cinco strings temáticas (NLP/sintomas/prontuário; extração de informação
 clínica/NER; comunicação médico-paciente/desfechos; biomarcadores
@@ -522,7 +521,7 @@ definitivo.
 \subsection{Seleção de estudos}
 % ---------------------------------------------------------------
 
-As buscas nas bases de dados eletrônicas (PubMed/MEDLINE, Scopus, Web of Science, CINAHL/EBSCO, Cochrane Library e Google Scholar) recuperaram 5.621 registros. Após o processo de deduplicação realizado no Zotero, que removeu 2.432 registros duplicados, obteve-se um total de 3.189 registros únicos. Estes foram submetidos à triagem por título, resultando na exclusão de 2.680 artigos pelos critérios de elegibilidade (1.120 por EC1, 584 por EC2, 134 por EC3, 281 por EC4, 358 por EC5 e 203 por EC6) e na seleção de 509 artigos aprovados para a triagem por resumo. Na triagem por resumo, foram excluídos 474 artigos (183 por EC1, 116 por EC2, 29 por EC3, 43 por EC4, 61 por EC5 e 42 por EC6), resultando em 35 artigos selecionados para avaliação de texto completo. Adicionalmente, 7 artigos identificados via \textit{snowballing} (rastreamento manual de referências) foram incluídos na avaliação de elegibilidade. Na fase de leitura na íntegra de texto completo (35 das bases e 7 do snowballing), foram excluídos 18 artigos das bases pelos critérios de elegibilidade (4 por EC1, 3 por EC2, 3 por EC3, 2 por EC4, 4 por EC5 e 2 por EC6) e 0 artigos de snowballing, restando 17 artigos das bases e 7 de snowballing. Ao final, 24 estudos foram incluídos na síntese qualitativa (17 da busca eletrônica nas bases e 7 provenientes do rastreamento manual). O fluxograma PRISMA-ScR detalhando todo o processo está apresentado na Fig.~\ref{fig:prisma}.
+As buscas nas bases de dados eletrônicas (PubMed/MEDLINE, Scopus, Web of Science, CINAHL/EBSCO, Cochrane Library e Google Scholar) recuperaram 5.621 registros, reduzidos a 3.189 registros únicos após deduplicação no Zotero. A triagem por título e por resumo excluiu progressivamente 2.680 e depois 474 registros pelos critérios de elegibilidade, resultando em 35 artigos selecionados para avaliação de texto completo; mais 7 artigos identificados via \textit{snowballing} (rastreamento manual de referências) foram incluídos diretamente nesta etapa. Na leitura na íntegra, 18 artigos das bases foram excluídos, restando 17 das bases e 7 do snowballing. Ao final, 24 estudos foram incluídos na síntese qualitativa. O detalhamento completo de cada critério de exclusão por etapa está apresentado no fluxograma PRISMA-ScR da Fig.~\ref{fig:prisma}.
 
 O exercício de pré-triagem assistida por LLM sinalizou corretamente 20 dos
 24 estudos incluídos como ``incluir'' (83\% de sensibilidade direta); mais
@@ -540,7 +539,7 @@ literatura metodológica sobre triagem assistida por LLM
 ferramenta complementar de apoio à decisão, eficiente em tempo, em vez de
 substituta da triagem humana.
 
-\begin{figure}[h]
+\begin{figure}[htbp]
   \centering
   \resizebox{\linewidth}{!}{\input{prisma_flow}}
   \caption{Fluxograma da busca primária em seis bases e do processo de
@@ -550,6 +549,7 @@ substituta da triagem humana.
   distinta e direcionada, não um conjunto fixo de exportações de bases.}
   \label{fig:prisma}
 \end{figure}
+\FloatBarrier
 
 A busca suplementar (Seção~\ref{sec:busca-supl}) avaliou 17~candidatos
 adicionais frente ao IC1--IC5: 7~foram incluídos (S25--S31), 1~foi
@@ -839,7 +839,7 @@ pacientes negros do que para pacientes brancos nos quatro motores
 testados, com implicações diretas para a implantação ética de Speech
 Analytics baseado em ASR (Seção~\ref{sec:discussao}).
 
-\begin{figure}[H]
+\begin{figure}[htbp]
   \centering
   \includegraphics[width=\linewidth]{forest_plot_WER_JBI.png}
   \caption{Forest plot da Taxa de Erro de Palavras (Eixo~B; cinco
@@ -849,6 +849,7 @@ Analytics baseado em ASR (Seção~\ref{sec:discussao}).
   turnos de fala, ou arquivos de áudio).}
   \label{fig:forest-wer}
 \end{figure}
+\FloatBarrier
 
 \textbf{Eixo A (F1-score).} Seis estudos primários independentes
 \citep{Sezgin2023,Watabe2025,Belousov2019,Alsentzer2019,Nath2022,Yeung2021}
@@ -866,7 +867,7 @@ usabilidade. A estimativa agrupada é, consequentemente, mais diretamente
 interpretável como o desempenho esperado para esta classe de modelos do
 que a estimativa do Eixo~B.
 
-\begin{figure}[H]
+\begin{figure}[htbp]
   \centering
   \includegraphics[width=\linewidth]{forest_plot_F1_JBI.png}
   \caption{Forest plot do F1-score (Eixo~A; seis estudos com estimativa
@@ -875,6 +876,7 @@ que a estimativa do Eixo~B.
   ($n$ instâncias/sentenças/documentos).}
   \label{fig:forest-f1}
 \end{figure}
+\FloatBarrier
 
 % ---------------------------------------------------------------
 \subsection{Eixo C: Comunicação médico-paciente}
@@ -1147,8 +1149,7 @@ negros do que para pacientes brancos nos quatro motores testados, um
 detalhe populacional consistente com o mesmo padrão de fundo: a acurácia
 de um \textit{pipeline} reflete o quanto seus dados de treino se
 assemelham à população à qual ele é aplicado. Qualquer implantação
-prospectiva (incluindo o protocolo que esta revisão fundamenta
-\citep{BaenaNeto2026}) deve validar a acurácia do ASR no seu contexto e
+prospectiva deve validar a acurácia do ASR no seu contexto e
 população-alvo, em vez de herdá-la de um \textit{benchmark}.
 
 \subsection*{Limitações desta revisão}
@@ -1197,9 +1198,9 @@ paciente.
 
 Esta revisão sistemática mapeou e, para dois de seus quatro eixos,
 meta-analisou o estado da arte em Speech Analytics e comunicação clínica,
-para estabelecer a fundamentação científica de estudos prospectivos que
-integrem análise automatizada da fala à avaliação da qualidade
-comunicacional em reabilitação ortopédica.
+estabelecendo a fundamentação científica necessária para estudos
+prospectivos que integrem análise automatizada da fala à avaliação da
+qualidade comunicacional na prática clínica.
 
 A evidência é desigual, não uniformemente avançada. A extração de
 entidades biomédicas amadureceu para um desempenho consistentemente bom
@@ -1230,9 +1231,7 @@ da comunicação clínica para monitoramento de adesão e qualidade do
 cuidado em tempo real, validando qualquer componente de ASR na sua
 população-alvo, em vez de herdar a acurácia de um \textit{benchmark}, e
 associando-o a um protocolo ético robusto que trate a voz como dado
-biométrico sensível. Esta revisão constitui a base de evidências
-consolidada para a fase empírica prospectiva desse programa de pesquisa
-no contexto do Sistema Único de Saúde.
+biométrico sensível.
 
 %% ================================================================
 \section*{Declarações}
